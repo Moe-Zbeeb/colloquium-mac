@@ -125,6 +125,9 @@ final class Studio: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptM
     file.addItem(
       withTitle: "Close", action: #selector(NSWindow.performClose(_:)), keyEquivalent: "w")
     let edit = menu("Edit")
+    insert(edit, "Quick Actions…", "actions", "k")
+    insert(edit, "Find a Slide…", "find", "f")
+    edit.addItem(.separator())
     insert(edit, "Undo", "undo", "z")
     insert(edit, "Redo", "redo", "z", [.command, .shift])
     edit.addItem(.separator())
@@ -138,8 +141,8 @@ final class Studio: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptM
     insert(slides, "Add Slide…", "add", "m", [.command, .shift])
     insert(slides, "Duplicate Slide", "dupe", "d")
     insert(slides, "Delete Slide", "remove")
-    insert(slides, "Move Earlier", "earlier")
-    insert(slides, "Move Later", "later")
+    insert(slides, "Move Earlier", "earlier", "[", [.command, .option])
+    insert(slides, "Move Later", "later", "]", [.command, .option])
     slides.addItem(.separator())
     insert(slides, "Show or Hide Notes", "notes", "n", [.command, .option])
     let show = menu("Play")
@@ -371,7 +374,8 @@ final class Studio: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptM
     Task { @MainActor in
       defer { busy = false }
       do {
-        guard try await js("return studio.canAct()") as? Bool == true else {
+        guard try await js("return studio.canAct(action)", ["action": action]) as? Bool == true
+        else {
           NSSound.beep()
           return
         }

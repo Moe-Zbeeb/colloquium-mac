@@ -115,6 +115,7 @@ footer:
         "@UI@": read(editor / "editor.css"),
         "@DATA@": packed(kit),
         "@EXAMPLE@": packed(example),
+        "@ACTIONS@": read(editor / "actions.js"),
         "@CODE@": read(editor / "editor.js"),
     }
     document = re.sub(r"@[A-Z]+@", lambda match: replacements[match[0]], read(editor / "editor.html"))

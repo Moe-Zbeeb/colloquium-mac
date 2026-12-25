@@ -672,6 +672,10 @@ document.addEventListener('keydown',e=>{
   if(playing || printing) return playerKey(e)
   const key=e.key.toLowerCase()
   if(e.ctrlKey || e.metaKey) {
+    if(key==='k' || key==='f') {
+      e.preventDefault()
+      return command(key==='k'?'actions':'find')
+    }
     if(['z','y','d','s','p'].includes(key)) e.preventDefault()
     if(key==='z') e.shiftKey?restore(redo,undo):restore(undo,redo)
     if(key==='y') restore(redo,undo)
@@ -730,10 +734,20 @@ function resize(){
   all(document,'.mini:not(:empty)').forEach(fit)
   checkBounds()
 }
+const palette=installActions({
+  el,frames,command,send,select,slides:()=>slides,position:()=>at,add:layout=>addSlide(fresh(layout))
+})
+el('quick').onclick=()=>command('actions')
+el('where').onclick=()=>command('find')
+function canAct(action) {
+  return !playing && !printing && (!document.querySelector('dialog[open]') ||
+    (el('palette').open && ['actions','find'].includes(action)))
+}
 function command(action){
   if(action==='stop'){stop();return}
-  if(printing || playing || document.querySelector('dialog[open]')) return false
+  if(!canAct(action)) return false
   exportsOpen(false)
+  if(action==='actions' || action==='find') palette.open(action==='find'?'slides':'all')
   if(action==='notes') el('notes-toggle').click()
   if(action==='new' || action==='sample'){
     const cover=fresh(0)
@@ -921,7 +935,7 @@ window.studio={
   snapshot:()=>JSON.stringify({version:1,slides,at}),
   saved:()=>{lastSave=new WeakSet([slides]);onDisk=true;notesRow=null;report();note('Saved')},
   notify:note,
-  canAct:()=>!document.querySelector('dialog[open]') && !printing && !playing,
+  canAct,
   metadata:()=>({count:slides.length,title:title(),dirty:!lastSave.has(slides),position:at}),
   advance,
   select

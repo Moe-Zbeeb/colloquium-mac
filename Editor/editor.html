@@ -15,6 +15,7 @@
     <button id="undo" aria-label="Undo" title="Undo (⌘Z)">↶</button>
     <button id="redo" aria-label="Redo" title="Redo (⇧⌘Z)">↷</button>
   </div>
+  <button id="quick" aria-label="Quick Actions" title="Quick Actions (⌘K)" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.75"/><path d="m16 16 5 5"/></svg><span>Quick Actions</span><kbd>⌘K</kbd></button>
   <span class="stretch"></span>
   <button id="new" title="New presentation (⌘N)">New</button>
   <button id="open" title="Open a presentation (⌘O)">Open</button>
@@ -37,7 +38,7 @@
   </aside>
   <main>
     <div id="actionbar">
-      <span id="where"></span><b id="layout"></b>
+      <button id="where" title="Find a slide (⌘F)" aria-haspopup="dialog"></button><b id="layout"></b>
       <button id="flip" class="flat" hidden>Show answer</button>
       <span class="stretch"></span>
       <div id="tools">
@@ -52,6 +53,21 @@
     <div id="hints" role="status"><button id="notes-toggle" aria-expanded="false">Notes</button><span id="tip">Click text to edit it.</span><span class="stretch"></span><span id="status">Saved</span></div>
   </main>
 </div>
+<dialog id="palette" aria-label="Quick Actions">
+  <div class="palette-input"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.75"/><path d="m16 16 5 5"/></svg>
+    <input id="query" type="text" role="combobox" aria-expanded="true" aria-controls="choices" aria-autocomplete="list" aria-label="Search actions, slides or layouts" autocomplete="off" spellcheck="false">
+    <button data-close aria-label="Close Quick Actions">esc</button>
+  </div>
+  <div id="scopes" role="group" aria-label="Filter results">
+    <button data-scope="all" aria-pressed="true">All</button>
+    <button data-scope="slides" aria-pressed="false">Slides</button>
+    <button data-scope="layouts" aria-pressed="false">Layouts</button>
+    <span class="stretch"></span><span id="result-count" role="status"></span>
+  </div>
+  <div id="choices" role="listbox" aria-label="Search results"><div id="results" role="presentation"></div></div>
+  <div id="no-results" hidden><b>No matches</b><p>Try a slide number, title, layout or action.</p></div>
+  <div id="key-help"><kbd>↑</kbd><kbd>↓</kbd> Navigate <span></span><kbd>↵</kbd> Choose <span></span><kbd>esc</kbd> Close</div>
+</dialog>
 <dialog id="picker" aria-labelledby="choose"><div class="dialogtitle"><h2 id="choose">Add a slide</h2><button data-close aria-label="Close">×</button></div>
 <input id="search" type="search" placeholder="Search layouts" aria-label="Search layouts"><div id="catalog"></div></dialog>
 <dialog id="edit" aria-labelledby="fieldname">
@@ -78,6 +94,7 @@
 <script type="application/json" id="library">@DATA@</script>
 <script type="application/json" id="saved">@EXAMPLE@</script>
 <script>
+@ACTIONS@
 @CODE@
 </script>
 </body>
