@@ -477,3 +477,16 @@
   #handbook p, #handbook ol {font-size:13px;line-height:1.45}
   .guide-buttons {margin:10px 0 14px}
 }
+#canvas .station [data-marker] {
+  position:absolute;
+  z-index:3;
+  left:-69px;
+  top:calc(var(--center) - 25px);
+  width:50px;
+  height:50px;
+  padding:0;
+  background:transparent;
+  border:0;
+}
+#canvas .station [data-marker]:hover {outline:2px solid var(--cyan);outline-offset:1px}
+#screen .slide .timeline-logo {cursor:default}

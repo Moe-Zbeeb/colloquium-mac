@@ -132,6 +132,7 @@ extension Studio {
         try await export(kind, to: folder.appendingPathComponent("Commute." + kind))
       }
       try await checkNavigation()
+      try await checkTimeline(in: folder)
       try await checkMarkdown()
       print("Verified all 69 layouts, editing, notes, undo, playback, saving, HTML, ZIP and PDF")
       exit(0)

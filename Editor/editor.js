@@ -18,6 +18,7 @@ let noticeTimer
 let selected = 0
 let imgDraft = null
 let imageKey = 0
+let logoIndex = null
 let fileVersion = 0
 const undo = []
 const redo = []
@@ -55,7 +56,10 @@ function note(text) {
 }
 function pictureSet(rows) {
   const media=new Set()
-  for(const row of rows) for(const image of Object.values(row.images)) media.add(image.data)
+  for(const row of rows) {
+    for(const image of Object.values(row.images)) media.add(image.data)
+    for(const logo of row.timelineLogos || []) if(logo) media.add(logo)
+  }
   return media
 }
 function remember(stack,next) {
@@ -128,6 +132,10 @@ function imagePath(s,n,key) {
   const label=slots[s.layout]?.length===2 ? (Number(key)===slots[s.layout][0]?'-left':'-right') : ''
   return 'assets/figure-'+num(n)+label+'.'+s.images[key].ext
 }
+function logoPath(data,n,i) {
+  const mime=data.slice(5,data.indexOf(';'))
+  return 'assets/logo-'+num(n)+'-'+(i+1)+'.'+accepted[mime]
+}
 function fill(s,n,mode) {
   const t=s.layout, template=frames[t]
   let block=mode==='md' ? template.md : template.html
@@ -139,6 +147,17 @@ function fill(s,n,mode) {
     if(url) x='<a href="'+html(url)+'" rel="noopener noreferrer" target="_blank">'+x+'</a>'
     return x
   })
+  if(t===68 && s.timelineLogos) {
+    let index=0
+    block=block.replace(/<div class="station [^"]+"[^>]*>/g,tag=>{
+      const i=index++,data=s.timelineLogos[i]
+      if(!data) return tag
+      const source=mode==='md' || mode==='export'
+        ? ' src="'+(mode==='md'?logoPath(data,n,i):data)+'"'
+        : ' data-logo="'+i+'"'
+      return tag+'<img class="timeline-logo"'+source+' alt="">'
+    })
+  }
   if(fig(t)) {
     let position=0
     block=block.replace(/<div class="slot">[\s\S]*?<\/div>/g,orig=>{
@@ -192,6 +211,17 @@ function draw(host,s,index,editing=false,playing=false) {
   const slide=host.firstElementChild
   slide.classList.add('active')
   for(const image of all(slide,'img[data-picture]')) image.src=s.images[image.dataset.picture].data
+  for(const image of all(slide,'img[data-logo]')) image.src=s.timelineLogos[image.dataset.logo]
+  if(editing && s.layout===68) {
+    all(slide,'.station').forEach((station,i)=>{
+      const control=document.createElement('button')
+      control.type='button'
+      control.dataset.marker=i
+      control.title='Edit logo for '+station.querySelector('h3').textContent
+      control.setAttribute('aria-label',control.title)
+      station.prepend(control)
+    })
+  }
   if(!playing) for(const step of all(slide,'.career-map .fragment')) step.classList.add('visible')
   if(editing) {
     for(const node of all(host,'.slot, .math, code, h1 strong, .year')) {
@@ -289,7 +319,7 @@ const hints=[
   'Click the figure to replace it or the citation to change the link. In Play, click the figure to enlarge it.',
   'Click a bullet to edit it. In Play, click the graph to enlarge it or the caption to open the original figure.'
 ]
-hints[68]='In Play, use → to build the timeline from the bottom up. Use ← to go back.'
+hints[68]='Click a marker to add a logo. In Play, use → to reveal each step from the bottom up.'
 function checkBounds() {
   const slide=el('canvas').firstElementChild
   if(!slide || !slide.offsetWidth) return
@@ -380,7 +410,7 @@ function paintNavigator(revealSelection=false) {
     const row=slides[index]
     if(index===dragIndex) continue
     if(index<first || index>=last || item.cover!==slides[0].fields || item.count!==slides.length ||
-        row.fields!==item.fields || row.images!==item.images || row.links!==item.links) {
+        row.fields!==item.fields || row.images!==item.images || row.links!==item.links || row.timelineLogos!==item.logos) {
       stripObserver.unobserve(item.button)
       item.button.remove()
       nearby.delete(index)
@@ -391,7 +421,7 @@ function paintNavigator(revealSelection=false) {
     if(!item) {
       const {fields,images,links}=slides[i]
       const button=thumb(slides[i],i,false)
-      item={button,fields,images,links,cover:slides[0].fields,count:slides.length}
+      item={button,fields,images,links,logos:slides[i].timelineLogos,cover:slides[0].fields,count:slides.length}
       nearby.set(i,item)
       rail.insertBefore(button,nearby.get(i+1)?.button || null)
     }
@@ -496,6 +526,7 @@ el('value').onkeydown=e=>{
   }
 }
 const accepted={'image/avif':'avif','image/png':'png','image/jpeg':'jpg','image/webp':'webp','image/svg+xml':'svg'}
+const imageData=/^data:image\/(png|jpeg|webp|avif|svg\+xml);base64,[a-zA-Z0-9+/]+=*$/
 function imageView() {
   const drop=el('drop')
   drop.replaceChildren()
@@ -506,18 +537,28 @@ function imageView() {
     drop.append(image)
   }
   const caption=document.createElement('span')
-  caption.textContent=imgDraft?'Choose another figure':'Choose a figure or drop it here'
+  const kind=logoIndex===null?'figure':'logo'
+  caption.textContent=imgDraft?'Choose another '+kind:'Choose a '+kind+' or drop it here'
   const hint=document.createElement('small')
   hint.textContent='PNG, JPEG, WebP, AVIF or SVG'
   drop.append(caption,hint)
-  el('clearimg').hidden=!current().images[imageKey]
+  el('clearimg').hidden=logoIndex===null?!current().images[imageKey]:!current().timelineLogos?.[logoIndex]
+  el('clearimg').textContent='Remove '+kind
   el('setimg').disabled=!imgDraft
 }
-function openImage(file,key) {
+function openImage(file,key,marker=null) {
+  logoIndex=marker
   const keys=slots[current().layout]
   imageKey=keys.includes(key)?key:keys.find(k=>!current().images[k]) || keys[0]
   el('imagecaption').textContent=current().layout===68?(imageKey===keys[0]?'First portrait':'Second portrait'):keys.length>1?(imageKey===keys[0]?'Left figure':'Right figure'):'Figure'
   imgDraft=current().images[imageKey]
+  if(logoIndex!==null) {
+    el('imagecaption').textContent='Timeline logo '+(logoIndex+1)
+    const data=current().timelineLogos?.[logoIndex]
+    imgDraft=data?{data}:null
+  }
+  el('alttext').hidden=logoIndex!==null
+  el('alttext').labels[0].hidden=logoIndex!==null
   el('alttext').value=imgDraft?.alt || ''
   el('filehint').textContent=''
   el('file').value=''
@@ -546,11 +587,12 @@ async function loadPicture(file) {
     await test.decode()
     if(ticket!==fileVersion) return
     imgDraft={ext:accepted[file.type],data,alt:''}
-    if(Math.max(test.naturalWidth,test.naturalHeight)>2400 && file.type!=='image/svg+xml'){
-      const limit=2400/Math.max(test.naturalWidth,test.naturalHeight)
+    const edge=logoIndex===null?2400:512
+    if(Math.max(test.naturalWidth,test.naturalHeight)>edge && file.type!=='image/svg+xml'){
+      const limit=edge/Math.max(test.naturalWidth,test.naturalHeight)
       const bitmap=document.createElement('canvas')
-      bitmap.width=Math.round(test.naturalWidth*limit)
-      bitmap.height=Math.round(test.naturalHeight*limit)
+      bitmap.width=Math.max(1,Math.round(test.naturalWidth*limit))
+      bitmap.height=Math.max(1,Math.round(test.naturalHeight*limit))
       bitmap.getContext('2d').drawImage(test,0,0,bitmap.width,bitmap.height)
       const mime=file.type==='image/jpeg'?'image/jpeg':'image/png'
       imgDraft={ext:accepted[mime],data:bitmap.toDataURL(mime,.93),alt:''}
@@ -569,10 +611,16 @@ async function loadPicture(file) {
 function putImage(img) {
   el('imagebox').close()
   const rows=slides.slice()
-  const images={...current().images}
-  if(img) images[imageKey]=img
-  else delete images[imageKey]
-  rows[at]={...current(),images}
+  if(logoIndex!==null) {
+    const timelineLogos=Array.from({length:6},(_,i)=>current().timelineLogos?.[i] || null)
+    timelineLogos[logoIndex]=img?.data || null
+    rows[at]={...current(),timelineLogos}
+  } else {
+    const images={...current().images}
+    if(img) images[imageKey]=img
+    else delete images[imageKey]
+    rows[at]={...current(),images}
+  }
   change(rows,at,answer,pictureSet(rows))
 }
 el('imageform').onsubmit=e=>{
@@ -596,8 +644,9 @@ document.addEventListener('drop',e=>{
   if(!file) return
   if(el('imagebox').open) loadPicture(file)
   else if(!document.querySelector('dialog[open]') && fig(current().layout)) {
-    const key=e.target.closest('.slot,figure img')?.dataset.slot
-    openImage(file,Number(key))
+    const marker=e.target.closest('[data-marker]')
+    const key=e.target.closest('.slot,figure img,.headshot img')?.dataset.slot
+    openImage(file,Number(key),marker?Number(marker.dataset.marker):null)
   }
   else if(!document.querySelector('dialog[open]')) note('Choose a slide with a figure first.')
 })
@@ -619,14 +668,20 @@ function source() {
   const images={...kit.assets}
   for(const [n,s] of slides.entries()){
     for(const [key,pic] of Object.entries(s.images)) images[imagePath(s,n,key).slice(7)]=pic.data
+    s.timelineLogos?.forEach((data,i)=>{
+      if(data) images[logoPath(data,n,i).slice(7)]=data
+    })
   }
   return JSON.stringify({markdown:markdown(),theme:kit.theme,guide:kit.guide,images,notices:JSON.parse(el('third-party-notices').textContent)})
 }
 el('canvas').onclick=e=>{
   e.preventDefault()
+  const marker=e.target.closest('[data-marker]')
+  if(marker) return openImage(null,null,Number(marker.dataset.marker))
   beginEdit(e.target.closest('[data-slot]'))
 }
 el('canvas').onkeydown=e=>{
+  if(e.target.closest('[data-marker]')) return
   if(['Enter',' '].includes(e.key)) {
     e.preventDefault()
     beginEdit(e.target.closest('[data-slot]'))
@@ -794,8 +849,11 @@ function validate(s){
     if(!Number.isInteger(row.layout) || !template || !Array.isArray(row.fields) || row.fields.length!==template.fields.length || !row.fields.every(v=>typeof v==='string')) throw Error('This deck uses an incompatible slide layout.')
     if(!row.images || !row.links || typeof row.images!=='object' || typeof row.links!=='object' || !Object.values(row.links).every(link=>typeof link==='string')) throw Error('Invalid slide data.')
     for(const [k,pic] of Object.entries(row.images)){
-      if(!slots[row.layout]?.includes(Number(k)) || !pic || typeof pic.data!=='string' || typeof pic.alt!=='string' || !/^(png|jpe?g|webp|avif|svg)$/.test(pic.ext) || !/^data:image\/(png|jpeg|webp|avif|svg\+xml);base64,[a-zA-Z0-9+/]+=*$/.test(pic.data)) throw Error('An image could not be loaded.')
+      if(!slots[row.layout]?.includes(Number(k)) || !pic || typeof pic.data!=='string' || typeof pic.alt!=='string' || !/^(png|jpe?g|webp|avif|svg)$/.test(pic.ext) || !imageData.test(pic.data)) throw Error('An image could not be loaded.')
     }
+    if(row.timelineLogos!==undefined && (row.layout!==68 || !Array.isArray(row.timelineLogos) ||
+       row.timelineLogos.length>6 || !row.timelineLogos.every(data=>data===null || data==='' ||
+         (typeof data==='string' && imageData.test(data))))) throw Error('Invalid timeline logo.')
     if(row.notes!==undefined && typeof row.notes!=='string') throw Error('Invalid speaker notes.')
   }
 }
