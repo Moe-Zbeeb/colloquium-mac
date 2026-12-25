@@ -1,0 +1,5 @@
+Vendor/** linguist-vendored
+*.colloquium linguist-language=JSON
+*.icns binary
+*.png binary
+*.woff2 binary

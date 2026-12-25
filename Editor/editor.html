@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Colloquium</title>
+@STYLE@
+<style>@UI@</style>
+</head>
+<body class="studio">
+<div id="screen" hidden><div id="player" class="sheet"></div><div id="zoom" hidden></div><div id="jump" hidden></div></div>
+<header id="mast">
+  <div class="brand"><img src="Badge.png" width="34" height="34" alt=""><b id="docname">Colloquium</b></div>
+  <div class="edit-history">
+    <button id="undo" aria-label="Undo" title="Undo (⌘Z)">↶</button>
+    <button id="redo" aria-label="Redo" title="Redo (⇧⌘Z)">↷</button>
+  </div>
+  <span class="stretch"></span>
+  <button id="new" title="New presentation (⌘N)">New</button>
+  <button id="open" title="Open a presentation (⌘O)">Open</button>
+  <button id="save" title="Save (⌘S)">Save</button>
+  <div class="downloads">
+    <button id="export" aria-expanded="false" aria-controls="options">Export <span aria-hidden="true">⌄</span></button>
+    <div id="options" hidden>
+      <button id="showfile">Offline presentation <small>HTML</small></button>
+      <button id="printfile">Save as PDF <small>PDF</small></button>
+      <button id="sourcefile">Colloquium source <small>ZIP</small></button>
+    </div>
+  </div>
+  <div class="playtools"><button id="begin" title="Present from the beginning (⇧⌘Return)">From start</button>
+  <button class="primary" id="preview" title="Present from this slide (⌘Return)">▶&ensp;Play</button></div>
+</header>
+<div id="studio-body">
+  <aside>
+    <div class="topnav"><button id="add">＋&ensp;Add slide</button></div>
+    <nav id="strip" aria-label="Slides"></nav>
+  </aside>
+  <main>
+    <div id="actionbar">
+      <span id="where"></span><b id="layout"></b>
+      <button id="flip" class="flat" hidden>Show answer</button>
+      <span class="stretch"></span>
+      <div id="tools">
+        <button id="earlier" aria-label="Move earlier" title="Move earlier">↑</button>
+        <button id="later" aria-label="Move later" title="Move later">↓</button>
+        <button id="dupe" title="Duplicate this slide (⌘D)">Duplicate</button>
+        <button id="remove" title="Delete this slide">Delete</button>
+      </div>
+    </div>
+    <div id="work"><div id="canvas" class="sheet"></div></div>
+    <div id="notepane" hidden><textarea id="notes" aria-label="Speaker notes" placeholder="Add speaker notes for this slide"></textarea></div>
+    <div id="hints" role="status"><button id="notes-toggle" aria-expanded="false">Notes</button><span id="tip">Click text to edit it.</span><span class="stretch"></span><span id="status">Saved</span></div>
+  </main>
+</div>
+<dialog id="picker" aria-labelledby="choose"><div class="dialogtitle"><h2 id="choose">Add a slide</h2><button data-close aria-label="Close">×</button></div>
+<input id="search" type="search" placeholder="Search layouts" aria-label="Search layouts"><div id="catalog"></div></dialog>
+<dialog id="edit" aria-labelledby="fieldname">
+  <form id="fieldform">
+    <div class="dialogtitle"><h2 id="fieldname">Edit text</h2><button type="button" data-close aria-label="Close">×</button></div>
+    <textarea id="value" aria-labelledby="fieldname" rows="3"></textarea>
+    <label id="linklabel" hidden>Source link <span>Optional</span><input type="url" id="link" placeholder="https://…" autocomplete="off"></label>
+    <div id="sample" hidden></div>
+    <p id="fieldhint"></p>
+    <div class="dialogbuttons"><button type="button" data-close>Cancel</button><button type="submit" class="primary">Apply</button></div>
+  </form>
+</dialog>
+<dialog id="imagebox" aria-labelledby="imagecaption">
+  <form id="imageform">
+    <div class="dialogtitle"><h2 id="imagecaption">Figure</h2><button type="button" data-close aria-label="Close">×</button></div>
+    <button id="drop" type="button"><span>Choose a figure or drop it here</span><small>PNG, JPEG, WebP, AVIF or SVG</small></button>
+    <input type="file" accept="image/png,image/jpeg,image/webp,image/avif,image/svg+xml" id="file" hidden>
+    <label for="alttext">Image description</label><input id="alttext" autocomplete="off" placeholder="Describe the figure for screen readers">
+    <p id="filehint"></p>
+    <div class="dialogbuttons"><button id="clearimg" type="button">Remove figure</button><span class="stretch"></span><button type="button" data-close>Cancel</button><button class="primary" id="setimg" type="submit">Apply</button></div>
+  </form>
+</dialog>
+<div role="status" hidden id="notice"></div>
+<script type="application/json" id="library">@DATA@</script>
+<script type="application/json" id="saved">@EXAMPLE@</script>
+<script>
+@CODE@
+</script>
+</body>
+</html>

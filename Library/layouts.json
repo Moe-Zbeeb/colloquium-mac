@@ -1,0 +1,1802 @@
+[
+  {
+    "name": "Cover",
+    "fields": [
+      "Presentation",
+      "title",
+      "2026",
+      "Research seminar",
+      "A short introduction to the topic",
+      "Your name",
+      "speaker@example.org"
+    ],
+    "html": "<section class=\"slide slide--title\">\n<h1>ZZFIT0ZZ ZZFIT1ZZ ZZFIT2ZZ</h1>\n<div class=\"slide-content\"><div class=\"event\">ZZFIT3ZZ</div>\n<p>ZZFIT4ZZ</p>\n<div class=\"speaker\"><span>ZZFIT5ZZ</span>\n<a href=\"mailto:ZZFIT6ZZ\">ZZFIT6ZZ</a>\n</div></div>\n</section>",
+    "md": "# ZZFIT0ZZ ZZFIT1ZZ ZZFIT2ZZ\n\n\n<div class=\"event\">ZZFIT3ZZ</div>\n\nZZFIT4ZZ\n\n<div class=\"speaker\"><span>ZZFIT5ZZ</span>\n<a href=\"mailto:ZZFIT6ZZ\">ZZFIT6ZZ</a>\n</div>"
+  },
+  {
+    "name": "Timeline",
+    "fields": [
+      "Milestones in AI research",
+      "2020",
+      "Starting point",
+      "What could models do at the time?",
+      "2022",
+      "New idea",
+      "What did researchers try next?",
+      "2024",
+      "Turning point",
+      "What could models do for the first time?",
+      "2026",
+      "Today",
+      "Which problem remains open?"
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"timeline\">\n<div><time>ZZFIT1ZZ</time><h3>ZZFIT2ZZ</h3><p>ZZFIT3ZZ</p></div>\n<div><time>ZZFIT4ZZ</time><h3>ZZFIT5ZZ</h3><p>ZZFIT6ZZ</p></div>\n<div><time>ZZFIT7ZZ</time><h3>ZZFIT8ZZ</h3><p>ZZFIT9ZZ</p></div>\n<div><time>ZZFIT10ZZ</time><h3>ZZFIT11ZZ</h3><p>ZZFIT12ZZ</p></div>\n</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"timeline\">\n<div><time>ZZFIT1ZZ</time><h3>ZZFIT2ZZ</h3><p>ZZFIT3ZZ</p></div>\n<div><time>ZZFIT4ZZ</time><h3>ZZFIT5ZZ</h3><p>ZZFIT6ZZ</p></div>\n<div><time>ZZFIT7ZZ</time><h3>ZZFIT8ZZ</h3><p>ZZFIT9ZZ</p></div>\n<div><time>ZZFIT10ZZ</time><h3>ZZFIT11ZZ</h3><p>ZZFIT12ZZ</p></div>\n</div>"
+  },
+  {
+    "name": "Year divider",
+    "fields": [
+      "Section title",
+      "2026",
+      "What changed that year?"
+    ],
+    "html": "<section class=\"slide slide--title\">\n<h1>ZZFIT0ZZ</h1>\n<div class=\"slide-content\"><p><time class=\"year\">ZZFIT1ZZ</time></p>\n<div class=\"section-question\">ZZFIT2ZZ</div></div>\n</section>",
+    "md": "# ZZFIT0ZZ\n\n<time class=\"year\">ZZFIT1ZZ</time>\n\n<div class=\"section-question\">ZZFIT2ZZ</div>"
+  },
+  {
+    "name": "Explain an idea",
+    "fields": [
+      "The idea in plain language",
+      "Explain the idea in one sentence",
+      "without the jargon.",
+      "Everyday example",
+      "A situation everyone in the room knows.",
+      "Where the analogy breaks",
+      "One important difference between the example and the model."
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"idea\">\n<p>ZZFIT1ZZ <strong>ZZFIT2ZZ</strong></p>\n</div>\n<div class=\"applications\">\n<div>\n<h3>ZZFIT3ZZ</h3>\n<p>ZZFIT4ZZ</p>\n</div>\n<div>\n<h3>ZZFIT5ZZ</h3>\n<p>ZZFIT6ZZ</p>\n</div>\n</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"idea\">\n\nZZFIT1ZZ **ZZFIT2ZZ**\n\n</div>\n\n<div class=\"applications\">\n<div>\n\n### ZZFIT3ZZ\n\nZZFIT4ZZ\n\n</div>\n<div>\n\n### ZZFIT5ZZ\n\nZZFIT6ZZ\n\n</div>\n</div>"
+  },
+  {
+    "name": "Paper spotlight",
+    "fields": [
+      "Paper title",
+      "Authors, venue and year",
+      "Figure from the paper",
+      "What to notice in the figure",
+      "Research question",
+      "What did the authors want to find out?",
+      "Method",
+      "What did they change or compare?",
+      "Finding",
+      "What did the experiment show?"
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"byline\">ZZFIT1ZZ</div>\n<div class=\"paper\">\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n<figcaption>ZZFIT3ZZ</figcaption>\n</figure>\n<div>\n<h3>ZZFIT4ZZ</h3>\n<p>ZZFIT5ZZ</p>\n<h3>ZZFIT6ZZ</h3>\n<p>ZZFIT7ZZ</p>\n<h3>ZZFIT8ZZ</h3>\n<p>ZZFIT9ZZ</p>\n</div>\n</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"byline\">ZZFIT1ZZ</div>\n\n<div class=\"paper\">\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n<figcaption>ZZFIT3ZZ</figcaption>\n</figure>\n<div>\n\n### ZZFIT4ZZ\n\nZZFIT5ZZ\n\n### ZZFIT6ZZ\n\nZZFIT7ZZ\n\n### ZZFIT8ZZ\n\nZZFIT9ZZ\n\n</div>\n</div>"
+  },
+  {
+    "name": "Compare methods",
+    "fields": [
+      "What changed?",
+      "One task for both approaches",
+      "Earlier approach",
+      "How the first method handled the task.",
+      "The limitation that motivated a change.",
+      "New approach",
+      "What the second method does differently.",
+      "The improvement and its cost."
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"shared\">ZZFIT1ZZ</div>\n<div class=\"comparison\">\n<div>\n<h3>ZZFIT2ZZ</h3>\n<p>ZZFIT3ZZ</p>\n<p>ZZFIT4ZZ</p>\n</div>\n<div>\n<h3>ZZFIT5ZZ</h3>\n<p>ZZFIT6ZZ</p>\n<p>ZZFIT7ZZ</p>\n</div>\n</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"shared\">ZZFIT1ZZ</div>\n\n<div class=\"comparison\">\n<div>\n\n### ZZFIT2ZZ\n\nZZFIT3ZZ\n\nZZFIT4ZZ\n\n</div>\n<div>\n\n### ZZFIT5ZZ\n\nZZFIT6ZZ\n\nZZFIT7ZZ\n\n</div>\n</div>"
+  },
+  {
+    "name": "Equation",
+    "fields": [
+      "How to read the equation",
+      "\\hat{y} = f_{\\theta}(x)",
+      "x",
+      "Input",
+      "What the model receives",
+      "\\theta",
+      "Parameters",
+      "What the model learns",
+      "\\hat{y}",
+      "Prediction",
+      "What the model returns"
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"equation\">\n<div class=\"math block\">\nZZFIT1ZZ\n</div>\n</div>\n<div class=\"terms\">\n<div>\n<p><span class=\"math inline\">ZZFIT2ZZ</span></p>\n<h3>ZZFIT3ZZ</h3>\n<p>ZZFIT4ZZ</p>\n</div>\n<div>\n<p><span class=\"math inline\">ZZFIT5ZZ</span></p>\n<h3>ZZFIT6ZZ</h3>\n<p>ZZFIT7ZZ</p>\n</div>\n<div>\n<p><span class=\"math inline\">ZZFIT8ZZ</span></p>\n<h3>ZZFIT9ZZ</h3>\n<p>ZZFIT10ZZ</p>\n</div>\n</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"equation\">\n\n$$\nZZFIT1ZZ\n$$\n\n</div>\n\n<div class=\"terms\">\n<div>\n\n$ZZFIT2ZZ$\n\n### ZZFIT3ZZ\n\nZZFIT4ZZ\n\n</div>\n<div>\n\n$ZZFIT5ZZ$\n\n### ZZFIT6ZZ\n\nZZFIT7ZZ\n\n</div>\n<div>\n\n$ZZFIT8ZZ$\n\n### ZZFIT9ZZ\n\nZZFIT10ZZ\n\n</div>\n</div>"
+  },
+  {
+    "name": "Predict and reveal",
+    "fields": [
+      "What will the model say?",
+      "Prompt",
+      "The exact prompt you gave the model.",
+      "Your prediction",
+      "What answer would you expect, and why?",
+      "Model response",
+      "The model’s answer, quoted exactly."
+    ],
+    "html": "<section class=\"slide slide--content\" data-fragment-count=\"1\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"exchange\">\n<div class=\"prompt\">\n<h3>ZZFIT1ZZ</h3>\n<p>ZZFIT2ZZ</p>\n</div>\n<div class=\"prediction\">\n<h3>ZZFIT3ZZ</h3>\n<p>ZZFIT4ZZ</p>\n</div>\n<div class=\"fragment\" data-fragment-index=\"1\">\n<h3>ZZFIT5ZZ</h3>\n<p>ZZFIT6ZZ</p>\n</div>\n</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"exchange\">\n<div class=\"prompt\">\n\n### ZZFIT1ZZ\n\nZZFIT2ZZ\n\n</div>\n<div class=\"prediction\">\n\n### ZZFIT3ZZ\n\nZZFIT4ZZ\n\n</div>\n<div class=\"fragment\" data-colloquium-fragment=\"1\">\n\n### ZZFIT5ZZ\n\nZZFIT6ZZ\n\n</div>\n</div>"
+  },
+  {
+    "name": "Code example",
+    "fields": [
+      "From an idea to code",
+      "Python",
+      "def predict(model, inputs):\n    outputs = model(inputs)\n    return outputs",
+      "What to change",
+      "Which input or setting should we vary?",
+      "What to watch",
+      "Which part of the output should we compare?"
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"lab\">\n<div>\n<h3>ZZFIT1ZZ</h3>\n<pre><code class=\"language-python\">ZZFIT2ZZ\n</code></pre>\n</div>\n<div>\n<h3>ZZFIT3ZZ</h3>\n<p>ZZFIT4ZZ</p>\n<h3>ZZFIT5ZZ</h3>\n<p>ZZFIT6ZZ</p>\n</div>\n</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"lab\">\n<div>\n\n### ZZFIT1ZZ\n\n```python\nZZFIT2ZZ\n```\n\n</div>\n<div>\n\n### ZZFIT3ZZ\n\nZZFIT4ZZ\n\n### ZZFIT5ZZ\n\nZZFIT6ZZ\n\n</div>\n</div>"
+  },
+  {
+    "name": "Full figure",
+    "fields": [
+      "Main result",
+      "Chart or diagram",
+      "The pattern to look for and why it matters",
+      "Source, figure number and year"
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><figure class=\"wide\">\n<div class=\"slot\">ZZFIT1ZZ</div>\n<figcaption>ZZFIT2ZZ</figcaption>\n</figure>\n<div class=\"source\">ZZFIT3ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<figure class=\"wide\">\n<div class=\"slot\">ZZFIT1ZZ</div>\n<figcaption>ZZFIT2ZZ</figcaption>\n</figure>\n\n<div class=\"source\">ZZFIT3ZZ</div>"
+  },
+  {
+    "name": "Two figures",
+    "fields": [
+      "How do the two runs differ?",
+      "First run",
+      "First figure",
+      "What pattern do you see?",
+      "Second run",
+      "Second figure",
+      "What changed when we varied one setting?",
+      "Source and experimental conditions"
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"paired\">\n<figure>\n<h3>ZZFIT1ZZ</h3>\n<div class=\"slot\">ZZFIT2ZZ</div>\n<figcaption>ZZFIT3ZZ</figcaption>\n</figure>\n<figure>\n<h3>ZZFIT4ZZ</h3>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n<div class=\"source\">ZZFIT7ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"paired\">\n<figure>\n<h3>ZZFIT1ZZ</h3>\n<div class=\"slot\">ZZFIT2ZZ</div>\n<figcaption>ZZFIT3ZZ</figcaption>\n</figure>\n<figure>\n<h3>ZZFIT4ZZ</h3>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"source\">ZZFIT7ZZ</div>"
+  },
+  {
+    "name": "Benchmarks",
+    "fields": [
+      "How do the models compare?",
+      "Task, test set and evaluation conditions",
+      "Model",
+      "Metric A",
+      "Metric B",
+      "Metric C",
+      "Baseline",
+      "–",
+      "–",
+      "–",
+      "Model A",
+      "–",
+      "–",
+      "–",
+      "Model B",
+      "–",
+      "–",
+      "–",
+      "Which difference matters for this task?",
+      "Source, table number and year"
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"benchmark\">ZZFIT1ZZ</div>\n<table>\n<thead>\n<tr>\n<th style=\"text-align:left\">ZZFIT2ZZ</th>\n<th style=\"text-align:right\">ZZFIT3ZZ</th>\n<th style=\"text-align:right\">ZZFIT4ZZ</th>\n<th style=\"text-align:right\">ZZFIT5ZZ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:left\">ZZFIT6ZZ</td>\n<td style=\"text-align:right\">ZZFIT7ZZ</td>\n<td style=\"text-align:right\">ZZFIT8ZZ</td>\n<td style=\"text-align:right\">ZZFIT9ZZ</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">ZZFIT10ZZ</td>\n<td style=\"text-align:right\">ZZFIT11ZZ</td>\n<td style=\"text-align:right\">ZZFIT12ZZ</td>\n<td style=\"text-align:right\">ZZFIT13ZZ</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">ZZFIT14ZZ</td>\n<td style=\"text-align:right\">ZZFIT15ZZ</td>\n<td style=\"text-align:right\">ZZFIT16ZZ</td>\n<td style=\"text-align:right\">ZZFIT17ZZ</td>\n</tr>\n</tbody>\n</table>\n<div class=\"interpretation\">ZZFIT18ZZ</div>\n<div class=\"source\">ZZFIT19ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"benchmark\">ZZFIT1ZZ</div>\n\n| ZZFIT2ZZ | ZZFIT3ZZ | ZZFIT4ZZ | ZZFIT5ZZ |\n| :--- | ---: | ---: | ---: |\n| ZZFIT6ZZ | ZZFIT7ZZ | ZZFIT8ZZ | ZZFIT9ZZ |\n| ZZFIT10ZZ | ZZFIT11ZZ | ZZFIT12ZZ | ZZFIT13ZZ |\n| ZZFIT14ZZ | ZZFIT15ZZ | ZZFIT16ZZ | ZZFIT17ZZ |\n\n<div class=\"interpretation\">ZZFIT18ZZ</div>\n\n<div class=\"source\">ZZFIT19ZZ</div>"
+  },
+  {
+    "name": "Key takeaways",
+    "fields": [
+      "What to remember",
+      "The idea",
+      "One idea you can explain in your own words.",
+      "The evidence",
+      "Which result supports that idea?",
+      "The open question",
+      "What would you test next?"
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"takeaways\">\n<div><h3>ZZFIT1ZZ</h3><p>ZZFIT2ZZ</p></div>\n<div><h3>ZZFIT3ZZ</h3><p>ZZFIT4ZZ</p></div>\n<div><h3>ZZFIT5ZZ</h3><p>ZZFIT6ZZ</p></div>\n</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"takeaways\">\n<div><h3>ZZFIT1ZZ</h3><p>ZZFIT2ZZ</p></div>\n<div><h3>ZZFIT3ZZ</h3><p>ZZFIT4ZZ</p></div>\n<div><h3>ZZFIT5ZZ</h3><p>ZZFIT6ZZ</p></div>\n</div>"
+  },
+  {
+    "name": "Further reading",
+    "fields": [
+      "Further reading",
+      "Foundational paper",
+      "Authors, venue and year",
+      "Where the idea began",
+      "Follow-up study",
+      "Authors, venue and year",
+      "What the next experiment tested",
+      "Hands-on tutorial",
+      "Author or project",
+      "How to try the method yourself"
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"readings\">\n<div><h3>ZZFIT1ZZ</h3><p>ZZFIT2ZZ</p><span>ZZFIT3ZZ</span></div>\n<div><h3>ZZFIT4ZZ</h3><p>ZZFIT5ZZ</p><span>ZZFIT6ZZ</span></div>\n<div><h3>ZZFIT7ZZ</h3><p>ZZFIT8ZZ</p><span>ZZFIT9ZZ</span></div>\n</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"readings\">\n<div><h3>ZZFIT1ZZ</h3><p>ZZFIT2ZZ</p><span>ZZFIT3ZZ</span></div>\n<div><h3>ZZFIT4ZZ</h3><p>ZZFIT5ZZ</p><span>ZZFIT6ZZ</span></div>\n<div><h3>ZZFIT7ZZ</h3><p>ZZFIT8ZZ</p><span>ZZFIT9ZZ</span></div>\n</div>"
+  },
+  {
+    "name": "Questions",
+    "fields": [
+      "Questions?",
+      "Your name",
+      "speaker@example.org"
+    ],
+    "html": "<section class=\"slide slide--title\">\n<h1>ZZFIT0ZZ</h1>\n<div class=\"slide-content\"><div class=\"speaker\"><span>ZZFIT1ZZ</span>\n<a href=\"mailto:ZZFIT2ZZ\">ZZFIT2ZZ</a>\n</div></div>\n</section>",
+    "md": "# ZZFIT0ZZ\n\n\n<div class=\"speaker\"><span>ZZFIT1ZZ</span>\n<a href=\"mailto:ZZFIT2ZZ\">ZZFIT2ZZ</a>\n</div>"
+  },
+  {
+    "name": "Three points and a figure",
+    "fields": [
+      "Three points and a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1"
+    ],
+    "imageSlots": [
+      4
+    ],
+    "linkSlots": [
+      6
+    ],
+    "bold": [
+      1,
+      2,
+      3
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study\">\n<div class=\"points\">\n<ul>\n<li>ZZFIT1ZZ</li>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT6ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study\">\n<div class=\"points\">\n\n- ZZFIT1ZZ\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT6ZZ</div>"
+  },
+  {
+    "name": "Result with two captions",
+    "fields": [
+      "Result with two captions",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1"
+    ],
+    "imageSlots": [
+      6
+    ],
+    "linkSlots": [
+      7,
+      8
+    ],
+    "bold": [
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study results\">\n<div class=\"points\">\n<ul>\n<li>ZZFIT1ZZ <code>ZZFIT2ZZ</code></li>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ <code>ZZFIT5ZZ</code></li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT6ZZ</div>\n<figcaption>ZZFIT7ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT8ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study results\">\n<div class=\"points\">\n\n- ZZFIT1ZZ <code>ZZFIT2ZZ</code>\n- ZZFIT3ZZ\n- ZZFIT4ZZ <code>ZZFIT5ZZ</code>\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT6ZZ</div>\n<figcaption>ZZFIT7ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT8ZZ</div>"
+  },
+  {
+    "name": "Figure with two references",
+    "fields": [
+      "Figure with two references",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1",
+      "Source 2"
+    ],
+    "imageSlots": [
+      4
+    ],
+    "linkSlots": [
+      6,
+      7
+    ],
+    "bold": [
+      1,
+      2,
+      3
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study lesson pretraining\">\n<div class=\"points\">\n<ul>\n<li>ZZFIT1ZZ</li>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study lesson pretraining\">\n<div class=\"points\">\n\n- ZZFIT1ZZ\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ</div>"
+  },
+  {
+    "name": "Two answers",
+    "fields": [
+      "How do two answers compare?",
+      "Give both approaches the same input.",
+      "First answer",
+      "Baseline",
+      "Describe the first answer.",
+      "What did it miss?",
+      "Second answer",
+      "New method",
+      "Describe the second answer.",
+      "What changed?",
+      "Compare the",
+      "evidence",
+      "for each answer.",
+      "First source",
+      "Second source"
+    ],
+    "linkSlots": [
+      13,
+      14
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"posttraining\">\n<p class=\"intro\">ZZFIT1ZZ</p>\n<div class=\"answers\">\n<div>\n<h3>ZZFIT2ZZ</h3>\n<div class=\"model\">ZZFIT3ZZ</div>\n<p>ZZFIT4ZZ</p>\n<div class=\"observation\">ZZFIT5ZZ</div>\n</div>\n<div>\n<h3>ZZFIT6ZZ</h3>\n<div class=\"model\">ZZFIT7ZZ</div>\n<p>ZZFIT8ZZ</p>\n<div class=\"observation\">ZZFIT9ZZ</div>\n</div>\n</div>\n<div class=\"explain\">ZZFIT10ZZ <strong>ZZFIT11ZZ</strong> ZZFIT12ZZ</div>\n</div>\n<div class=\"paperlink\">ZZFIT13ZZ · ZZFIT14ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"posttraining\">\n<p class=\"intro\">ZZFIT1ZZ</p>\n<div class=\"answers\">\n<div>\n<h3>ZZFIT2ZZ</h3>\n<div class=\"model\">ZZFIT3ZZ</div>\n<p>ZZFIT4ZZ</p>\n<div class=\"observation\">ZZFIT5ZZ</div>\n</div>\n<div>\n<h3>ZZFIT6ZZ</h3>\n<div class=\"model\">ZZFIT7ZZ</div>\n<p>ZZFIT8ZZ</p>\n<div class=\"observation\">ZZFIT9ZZ</div>\n</div>\n</div>\n<div class=\"explain\">ZZFIT10ZZ <strong>ZZFIT11ZZ</strong> ZZFIT12ZZ</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT13ZZ · ZZFIT14ZZ</div>"
+  },
+  {
+    "name": "Short diagram",
+    "fields": [
+      "Short diagram",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1"
+    ],
+    "imageSlots": [
+      4
+    ],
+    "linkSlots": [
+      6
+    ],
+    "bold": [
+      1,
+      2,
+      3
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study lesson agent-loop\">\n<div class=\"points\">\n<ul>\n<li>ZZFIT1ZZ</li>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT6ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study lesson agent-loop\">\n<div class=\"points\">\n\n- ZZFIT1ZZ\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT6ZZ</div>"
+  },
+  {
+    "name": "Tall diagram",
+    "fields": [
+      "Tall diagram",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1",
+      "Source 2"
+    ],
+    "imageSlots": [
+      4
+    ],
+    "linkSlots": [
+      6,
+      7
+    ],
+    "bold": [
+      1,
+      2,
+      3
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study lesson cartpole\">\n<div class=\"points\">\n<ul>\n<li>ZZFIT1ZZ</li>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study lesson cartpole\">\n<div class=\"points\">\n\n- ZZFIT1ZZ\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ</div>"
+  },
+  {
+    "name": "Five-row comparison",
+    "fields": [
+      "Five-row comparison",
+      "State the question and describe the comparison.",
+      "Item 1",
+      "Item 2",
+      "Item 3",
+      "Item 4",
+      "Item 5",
+      "Item 6",
+      "Item 7",
+      "Item 8",
+      "Item 9",
+      "Item 10",
+      "Item 11",
+      "Item 12",
+      "Item 13",
+      "Item 14",
+      "Item 15",
+      "Item 16",
+      "Item 17",
+      "Item 18",
+      "Source 1",
+      "Source 2"
+    ],
+    "linkSlots": [
+      20,
+      21
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"mapping\">\n<p>ZZFIT1ZZ</p>\n<table>\n<thead>\n<tr>\n<th>ZZFIT2ZZ</th>\n<th>ZZFIT3ZZ</th>\n<th>ZZFIT4ZZ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ZZFIT5ZZ</td>\n<td>ZZFIT6ZZ</td>\n<td>ZZFIT7ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT8ZZ</td>\n<td>ZZFIT9ZZ</td>\n<td>ZZFIT10ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT11ZZ</td>\n<td>ZZFIT12ZZ</td>\n<td>ZZFIT13ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT14ZZ</td>\n<td>ZZFIT15ZZ</td>\n<td>ZZFIT16ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT17ZZ</td>\n<td>ZZFIT18ZZ</td>\n<td>ZZFIT19ZZ</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"paperlink\">ZZFIT20ZZ · ZZFIT21ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"mapping\">\n<p>ZZFIT1ZZ</p>\n\n| ZZFIT2ZZ | ZZFIT3ZZ | ZZFIT4ZZ |\n| --- | --- | --- |\n| ZZFIT5ZZ | ZZFIT6ZZ | ZZFIT7ZZ |\n| ZZFIT8ZZ | ZZFIT9ZZ | ZZFIT10ZZ |\n| ZZFIT11ZZ | ZZFIT12ZZ | ZZFIT13ZZ |\n| ZZFIT14ZZ | ZZFIT15ZZ | ZZFIT16ZZ |\n| ZZFIT17ZZ | ZZFIT18ZZ | ZZFIT19ZZ |\n\n</div>\n\n<div class=\"paperlink\">ZZFIT20ZZ · ZZFIT21ZZ</div>"
+  },
+  {
+    "name": "Process overview",
+    "fields": [
+      "Process overview",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Describe what changed.",
+      "Source 1",
+      "Source 2"
+    ],
+    "imageSlots": [
+      1
+    ],
+    "linkSlots": [
+      6,
+      7
+    ],
+    "bold": [
+      2,
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study recipe\">\n<figure>\n<div class=\"slot\">ZZFIT1ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n<div class=\"finding\">ZZFIT5ZZ</div>\n</div>\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study recipe\">\n<figure>\n<div class=\"slot\">ZZFIT1ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n<div class=\"finding\">ZZFIT5ZZ</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ</div>"
+  },
+  {
+    "name": "Verification diagram",
+    "fields": [
+      "Verification diagram",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1",
+      "Source 2"
+    ],
+    "imageSlots": [
+      4
+    ],
+    "linkSlots": [
+      6,
+      7
+    ],
+    "bold": [
+      1,
+      2,
+      3
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study lesson verifier\">\n<div class=\"points\">\n<ul>\n<li>ZZFIT1ZZ</li>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study lesson verifier\">\n<div class=\"points\">\n\n- ZZFIT1ZZ\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ</div>"
+  },
+  {
+    "name": "Side-by-side evidence",
+    "fields": [
+      "Side-by-side evidence",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1"
+    ],
+    "imageSlots": [
+      4
+    ],
+    "linkSlots": [
+      6
+    ],
+    "bold": [
+      1,
+      2,
+      3
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study icl recognition\">\n<div class=\"points\">\n<ul>\n<li>ZZFIT1ZZ</li>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT6ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study icl recognition\">\n<div class=\"points\">\n\n- ZZFIT1ZZ\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT6ZZ</div>"
+  },
+  {
+    "name": "Labels and observations",
+    "fields": [
+      "Labels and observations",
+      "Add a figure",
+      "What should the reader notice?",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Source 1",
+      "Source 2"
+    ],
+    "imageSlots": [
+      1
+    ],
+    "linkSlots": [
+      5,
+      6
+    ],
+    "bold": [
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study icl labels\">\n<figure>\n<div class=\"slot\">ZZFIT1ZZ</div>\n<figcaption>ZZFIT2ZZ</figcaption>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study icl labels\">\n<figure>\n<div class=\"slot\">ZZFIT1ZZ</div>\n<figcaption>ZZFIT2ZZ</figcaption>\n</figure>\n<div class=\"points\">\n\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ</div>"
+  },
+  {
+    "name": "Illustrated mechanism",
+    "fields": [
+      "Illustrated mechanism",
+      "Describe what changed.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Describe what changed.",
+      "Source 1"
+    ],
+    "imageSlots": [
+      2
+    ],
+    "linkSlots": [
+      6
+    ],
+    "bold": [
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study icl induction\">\n<p class=\"question\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n<div class=\"finding\">ZZFIT5ZZ</div>\n</div>\n<div class=\"paperlink\">ZZFIT6ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study icl induction\">\n<p class=\"question\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n<div class=\"finding\">ZZFIT5ZZ</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT6ZZ</div>"
+  },
+  {
+    "name": "Wide formula",
+    "fields": [
+      "Wide formula",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Source 1",
+      "Source 2"
+    ],
+    "imageSlots": [
+      1
+    ],
+    "linkSlots": [
+      5,
+      6
+    ],
+    "bold": [
+      2,
+      3
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study grpo\">\n<figure>\n<div class=\"slot\">ZZFIT1ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study grpo\">\n<figure>\n<div class=\"slot\">ZZFIT1ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ</div>"
+  },
+  {
+    "name": "Worked example",
+    "fields": [
+      "Worked example",
+      "State the question and describe the comparison.",
+      "Item 1",
+      "Item 2",
+      "Item 3",
+      "Item 4",
+      "Item 5",
+      "Item 6",
+      "Item 7",
+      "Item 8",
+      "Item 9",
+      "Item 10",
+      "Item 11",
+      "Item 12",
+      "Item 13",
+      "Item 14",
+      "Item 15",
+      "Item 16",
+      "Item 17",
+      "Item 18",
+      "Item 19",
+      "Item 20",
+      "Explain the",
+      "Describe what changed.",
+      "Source 1",
+      "Source 2"
+    ],
+    "linkSlots": [
+      24,
+      25
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"mapping attempts\">\n<p>ZZFIT1ZZ</p>\n<table>\n<thead>\n<tr>\n<th>ZZFIT2ZZ</th>\n<th>ZZFIT3ZZ</th>\n<th>ZZFIT4ZZ</th>\n<th>ZZFIT5ZZ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ZZFIT6ZZ</td>\n<td>ZZFIT7ZZ</td>\n<td>ZZFIT8ZZ</td>\n<td>ZZFIT9ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT10ZZ</td>\n<td>ZZFIT11ZZ</td>\n<td>ZZFIT12ZZ</td>\n<td>ZZFIT13ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT14ZZ</td>\n<td>ZZFIT15ZZ</td>\n<td>ZZFIT16ZZ</td>\n<td>ZZFIT17ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT18ZZ</td>\n<td>ZZFIT19ZZ</td>\n<td>ZZFIT20ZZ</td>\n<td>ZZFIT21ZZ</td>\n</tr>\n</tbody>\n</table>\n<p class=\"explain\">ZZFIT22ZZ</p>\n<p class=\"finding\">ZZFIT23ZZ</p>\n</div>\n<div class=\"paperlink\">ZZFIT24ZZ · ZZFIT25ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"mapping attempts\">\n<p>ZZFIT1ZZ</p>\n\n| ZZFIT2ZZ | ZZFIT3ZZ | ZZFIT4ZZ | ZZFIT5ZZ |\n| --- | --- | --- | --- |\n| ZZFIT6ZZ | ZZFIT7ZZ | ZZFIT8ZZ | ZZFIT9ZZ |\n| ZZFIT10ZZ | ZZFIT11ZZ | ZZFIT12ZZ | ZZFIT13ZZ |\n| ZZFIT14ZZ | ZZFIT15ZZ | ZZFIT16ZZ | ZZFIT17ZZ |\n| ZZFIT18ZZ | ZZFIT19ZZ | ZZFIT20ZZ | ZZFIT21ZZ |\n\n<p class=\"explain\">ZZFIT22ZZ</p>\n<p class=\"finding\">ZZFIT23ZZ</p>\n</div>\n\n<div class=\"paperlink\">ZZFIT24ZZ · ZZFIT25ZZ</div>"
+  },
+  {
+    "name": "Diagram with three claims",
+    "fields": [
+      "Diagram with three claims",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1",
+      "Source 2"
+    ],
+    "imageSlots": [
+      4
+    ],
+    "linkSlots": [
+      6,
+      7
+    ],
+    "bold": [
+      1,
+      2,
+      3
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study lesson r1zero\">\n<div class=\"points\">\n<ul>\n<li>ZZFIT1ZZ</li>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study lesson r1zero\">\n<div class=\"points\">\n\n- ZZFIT1ZZ\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ</div>"
+  },
+  {
+    "name": "Checking a solution",
+    "fields": [
+      "Checking a solution",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Describe what changed.",
+      "Describe what changed.",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      5
+    ],
+    "linkSlots": [
+      7,
+      8,
+      9
+    ],
+    "bold": [
+      1,
+      2
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study lesson r1zero reflection\">\n<div class=\"points\">\n<ul>\n<li>ZZFIT1ZZ</li>\n<li>ZZFIT2ZZ</li>\n</ul>\n<p class=\"trace\">ZZFIT3ZZ</p>\n<p class=\"credit\">ZZFIT4ZZ</p>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ · ZZFIT9ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study lesson r1zero reflection\">\n<div class=\"points\">\n\n- ZZFIT1ZZ\n- ZZFIT2ZZ\n\n<p class=\"trace\">ZZFIT3ZZ</p>\n<p class=\"credit\">ZZFIT4ZZ</p>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ · ZZFIT9ZZ</div>"
+  },
+  {
+    "name": "Vote comparison",
+    "fields": [
+      "Vote comparison",
+      "State the question and describe the comparison.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      2
+    ],
+    "linkSlots": [
+      5,
+      6,
+      7
+    ],
+    "bold": [
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study voting\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study voting\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div>"
+  },
+  {
+    "name": "Budget comparison",
+    "fields": [
+      "Budget comparison",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      4
+    ],
+    "linkSlots": [
+      6,
+      7,
+      8
+    ],
+    "bold": [
+      1,
+      2,
+      3
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study lesson r1zero budget\">\n<div class=\"points\">\n<ul>\n<li>ZZFIT1ZZ</li>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ · ZZFIT8ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study lesson r1zero budget\">\n<div class=\"points\">\n\n- ZZFIT1ZZ\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ · ZZFIT8ZZ</div>"
+  },
+  {
+    "name": "Teacher and student",
+    "fields": [
+      "Teacher and student",
+      "State the question and describe the comparison.",
+      "Describe what changed.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      3
+    ],
+    "linkSlots": [
+      6,
+      7,
+      8
+    ],
+    "bold": [
+      4,
+      5
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study kd\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<p class=\"problem\">ZZFIT2ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT3ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT4ZZ</li>\n<li>ZZFIT5ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ · ZZFIT8ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study kd\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<p class=\"problem\">ZZFIT2ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT3ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT4ZZ\n- ZZFIT5ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ · ZZFIT8ZZ</div>"
+  },
+  {
+    "name": "Three-step method",
+    "fields": [
+      "Three-step method",
+      "State the question and describe the comparison.",
+      "Describe what changed.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      3
+    ],
+    "linkSlots": [
+      7,
+      8,
+      9
+    ],
+    "bold": [
+      4,
+      5
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study kd\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<p class=\"problem\">ZZFIT2ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT3ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT4ZZ</li>\n<li>ZZFIT5ZZ</li>\n<li>ZZFIT6ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ · ZZFIT9ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study kd\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<p class=\"problem\">ZZFIT2ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT3ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT4ZZ\n- ZZFIT5ZZ\n- ZZFIT6ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ · ZZFIT9ZZ</div>"
+  },
+  {
+    "name": "Equation with table",
+    "fields": [
+      "Two ways to measure a difference",
+      "Use the same examples to compare the metrics.",
+      "Metric",
+      "Question",
+      "Unit",
+      "First",
+      "What changes?",
+      "Units",
+      "Second",
+      "What stays fixed?",
+      "Units",
+      "Third",
+      "How large is the error?",
+      "Units",
+      "\\Delta = b-a",
+      "First observation",
+      "What did you expect?",
+      "Second observation",
+      "What surprised you?",
+      "Definition",
+      "Data",
+      "Method"
+    ],
+    "linkSlots": [
+      20,
+      21
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"mapping kl\">\n<p>ZZFIT1ZZ</p>\n<table>\n<thead>\n<tr>\n<th>ZZFIT2ZZ</th>\n<th>ZZFIT3ZZ</th>\n<th>ZZFIT4ZZ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ZZFIT5ZZ</td>\n<td>ZZFIT6ZZ</td>\n<td>ZZFIT7ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT8ZZ</td>\n<td>ZZFIT9ZZ</td>\n<td>ZZFIT10ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT11ZZ</td>\n<td>ZZFIT12ZZ</td>\n<td>ZZFIT13ZZ</td>\n</tr>\n</tbody>\n</table>\n<div class=\"klmath\">\n<div class=\"math block\">\nZZFIT14ZZ\n</div>\n</div>\n<div class=\"answers\">\n<div>\n<h3>ZZFIT15ZZ</h3>\n<p>ZZFIT16ZZ</p>\n</div>\n<div>\n<h3>ZZFIT17ZZ</h3>\n<p>ZZFIT18ZZ</p>\n</div>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT19ZZ · ZZFIT20ZZ · ZZFIT21ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"mapping kl\">\n<p>ZZFIT1ZZ</p>\n\n| ZZFIT2ZZ | ZZFIT3ZZ | ZZFIT4ZZ |\n| --- | --- | --- |\n| ZZFIT5ZZ | ZZFIT6ZZ | ZZFIT7ZZ |\n| ZZFIT8ZZ | ZZFIT9ZZ | ZZFIT10ZZ |\n| ZZFIT11ZZ | ZZFIT12ZZ | ZZFIT13ZZ |\n\n<div class=\"klmath\">\n\n$$\nZZFIT14ZZ\n$$\n\n</div>\n<div class=\"answers\">\n<div>\n<h3>ZZFIT15ZZ</h3>\n<p>ZZFIT16ZZ</p>\n</div>\n<div>\n<h3>ZZFIT17ZZ</h3>\n<p>ZZFIT18ZZ</p>\n</div>\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT19ZZ · ZZFIT20ZZ · ZZFIT21ZZ</div>"
+  },
+  {
+    "name": "Side-by-side distributions",
+    "fields": [
+      "Side-by-side distributions",
+      "State the question and describe the comparison.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      2
+    ],
+    "linkSlots": [
+      5,
+      6,
+      7
+    ],
+    "bold": [
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study peaks\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study peaks\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div>"
+  },
+  {
+    "name": "Results with citations",
+    "fields": [
+      "Results with citations",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      4
+    ],
+    "linkSlots": [
+      6,
+      7,
+      8
+    ],
+    "bold": [
+      1,
+      2,
+      3
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study lesson opdresult\">\n<div class=\"points\">\n<ul>\n<li>ZZFIT1ZZ</li>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ · ZZFIT8ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study lesson opdresult\">\n<div class=\"points\">\n\n- ZZFIT1ZZ\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ · ZZFIT8ZZ</div>"
+  },
+  {
+    "name": "Feedback loop",
+    "fields": [
+      "Feedback loop",
+      "State the question and describe the comparison.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      2
+    ],
+    "linkSlots": [
+      5,
+      6,
+      7
+    ],
+    "bold": [
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study selfdistill\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study selfdistill\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div>"
+  },
+  {
+    "name": "Tool call",
+    "fields": [
+      "Tool call",
+      "State the question and describe the comparison.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      2
+    ],
+    "linkSlots": [
+      5,
+      6,
+      7
+    ],
+    "bold": [
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study selfdistill tools\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study selfdistill tools\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div>"
+  },
+  {
+    "name": "Process sequence",
+    "fields": [
+      "Process sequence",
+      "State the question and describe the comparison.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      2
+    ],
+    "linkSlots": [
+      6,
+      7,
+      8
+    ],
+    "bold": [
+      3,
+      4,
+      5
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study toolformer\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n<li>ZZFIT5ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ · ZZFIT8ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study toolformer\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n- ZZFIT5ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ · ZZFIT8ZZ</div>"
+  },
+  {
+    "name": "Three steps with figure",
+    "fields": [
+      "Three steps with figure",
+      "Describe what changed.",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      5
+    ],
+    "linkSlots": [
+      7,
+      8,
+      9
+    ],
+    "bold": [
+      2,
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study lesson reactloop\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT1ZZ</p>\n<ul>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ · ZZFIT9ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study lesson reactloop\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT1ZZ</p>\n\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ · ZZFIT9ZZ</div>"
+  },
+  {
+    "name": "Training comparison",
+    "fields": [
+      "Training comparison",
+      "State the question and describe the comparison.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      2
+    ],
+    "linkSlots": [
+      5,
+      6,
+      7
+    ],
+    "bold": [
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study reacttraining\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study reacttraining\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div>"
+  },
+  {
+    "name": "Interaction loop",
+    "fields": [
+      "Interaction loop",
+      "State the question and describe the comparison.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      2
+    ],
+    "linkSlots": [
+      5,
+      6,
+      7
+    ],
+    "bold": [
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study agentic\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study agentic\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div>"
+  },
+  {
+    "name": "Task illustration",
+    "fields": [
+      "Task illustration",
+      "Describe what changed.",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      5
+    ],
+    "linkSlots": [
+      7,
+      8,
+      9
+    ],
+    "bold": [
+      2,
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study lesson tmax\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT1ZZ</p>\n<ul>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ · ZZFIT9ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study lesson tmax\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT1ZZ</p>\n\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ · ZZFIT9ZZ</div>"
+  },
+  {
+    "name": "Unexpected result",
+    "fields": [
+      "Unexpected result",
+      "State the question and describe the comparison.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      2
+    ],
+    "linkSlots": [
+      5,
+      6,
+      7
+    ],
+    "bold": [
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study agentic reward\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study agentic reward\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div>"
+  },
+  {
+    "name": "Parallel stages",
+    "fields": [
+      "Parallel stages",
+      "State the question and describe the comparison.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      2
+    ],
+    "linkSlots": [
+      6,
+      7,
+      8
+    ],
+    "bold": [
+      3,
+      4,
+      5
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study experiment draft\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n<li>ZZFIT5ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ · ZZFIT8ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study experiment draft\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n- ZZFIT5ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ · ZZFIT8ZZ</div>"
+  },
+  {
+    "name": "Method comparison",
+    "fields": [
+      "Method comparison",
+      "State the question and describe the comparison.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      2
+    ],
+    "linkSlots": [
+      5,
+      6,
+      7
+    ],
+    "bold": [
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study experiment dflash\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study experiment dflash\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div>"
+  },
+  {
+    "name": "Architecture",
+    "fields": [
+      "Architecture",
+      "Describe what changed.",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1",
+      "Source 2"
+    ],
+    "imageSlots": [
+      5
+    ],
+    "linkSlots": [
+      7,
+      8
+    ],
+    "bold": [
+      2,
+      3
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study lesson fieldstudy vit\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT1ZZ</p>\n<ul>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study lesson fieldstudy vit\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT1ZZ</p>\n\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ</div>"
+  },
+  {
+    "name": "Shared representations",
+    "fields": [
+      "Shared representations",
+      "State the question and describe the comparison.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      2
+    ],
+    "linkSlots": [
+      5,
+      6,
+      7
+    ],
+    "bold": [
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study experiment clip\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study experiment clip\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div>"
+  },
+  {
+    "name": "Image regions",
+    "fields": [
+      "Image regions",
+      "State the question and describe the comparison.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      2
+    ],
+    "linkSlots": [
+      5,
+      6,
+      7
+    ],
+    "bold": [
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study experiment zooming\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study experiment zooming\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT2ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT5ZZ · ZZFIT6ZZ · ZZFIT7ZZ</div>"
+  },
+  {
+    "name": "Packing example",
+    "fields": [
+      "Packing example",
+      "Describe what changed.",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1",
+      "Source 2"
+    ],
+    "imageSlots": [
+      5
+    ],
+    "linkSlots": [
+      7,
+      8
+    ],
+    "bold": [
+      2,
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study lesson fieldstudy packing\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT1ZZ</p>\n<ul>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study lesson fieldstudy packing\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT1ZZ</p>\n\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ</div>"
+  },
+  {
+    "name": "Proof outline",
+    "fields": [
+      "Proof outline",
+      "Describe what changed.",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      5
+    ],
+    "linkSlots": [
+      7,
+      8,
+      9
+    ],
+    "bold": [
+      2,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study lesson fieldstudy olympiad\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT1ZZ</p>\n<ul>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ · ZZFIT9ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study lesson fieldstudy olympiad\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT1ZZ</p>\n\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ · ZZFIT9ZZ</div>"
+  },
+  {
+    "name": "Geometry",
+    "fields": [
+      "Geometry",
+      "Describe what changed.",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      5
+    ],
+    "linkSlots": [
+      7,
+      8,
+      9
+    ],
+    "bold": [
+      2,
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study lesson fieldstudy distances\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT1ZZ</p>\n<ul>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ · ZZFIT9ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study lesson fieldstudy distances\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT1ZZ</p>\n\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ · ZZFIT9ZZ</div>"
+  },
+  {
+    "name": "Discussion",
+    "fields": [
+      "Discussion",
+      "State the question and describe the comparison.",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Add a figure",
+      "What result would change your mind?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      4
+    ],
+    "linkSlots": [
+      6,
+      7,
+      8
+    ],
+    "bold": [
+      2,
+      3,
+      5
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"study experiment discussion\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<div class=\"points\">\n<ul>\n<li>ZZFIT2ZZ</li>\n<li>ZZFIT3ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT5ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ · ZZFIT8ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"study experiment discussion\">\n<p class=\"setup\">ZZFIT1ZZ</p>\n<div class=\"points\">\n\n- ZZFIT2ZZ\n- ZZFIT3ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT4ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT5ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ · ZZFIT8ZZ</div>"
+  },
+  {
+    "name": "Team comparison",
+    "fields": [
+      "Team comparison",
+      "Section",
+      "Describe what changed.",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1",
+      "Source 2"
+    ],
+    "imageSlots": [
+      6
+    ],
+    "linkSlots": [
+      8,
+      9
+    ],
+    "bold": [
+      3,
+      4,
+      5
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"study lesson fieldstudy teams\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT2ZZ</p>\n<ul>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n<li>ZZFIT5ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT6ZZ</div>\n<figcaption>ZZFIT7ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT8ZZ · ZZFIT9ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"study lesson fieldstudy teams\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT2ZZ</p>\n\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n- ZZFIT5ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT6ZZ</div>\n<figcaption>ZZFIT7ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT8ZZ · ZZFIT9ZZ</div>"
+  },
+  {
+    "name": "Memory example",
+    "fields": [
+      "Memory example",
+      "Section",
+      "State the question and describe the comparison.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      3
+    ],
+    "linkSlots": [
+      7,
+      8,
+      9
+    ],
+    "bold": [
+      4,
+      6
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"study experiment memory\">\n<p class=\"setup\">ZZFIT2ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT3ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT4ZZ</li>\n<li>ZZFIT5ZZ</li>\n<li>ZZFIT6ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ · ZZFIT9ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"study experiment memory\">\n<p class=\"setup\">ZZFIT2ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT3ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT4ZZ\n- ZZFIT5ZZ\n- ZZFIT6ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ · ZZFIT9ZZ</div>"
+  },
+  {
+    "name": "Repeated trials",
+    "fields": [
+      "Repeated trials",
+      "Section",
+      "State the question and describe the comparison.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      3
+    ],
+    "linkSlots": [
+      7,
+      8,
+      9
+    ],
+    "bold": [
+      4,
+      5,
+      6
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"study experiment retry\">\n<p class=\"setup\">ZZFIT2ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT3ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT4ZZ</li>\n<li>ZZFIT5ZZ</li>\n<li>ZZFIT6ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ · ZZFIT9ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"study experiment retry\">\n<p class=\"setup\">ZZFIT2ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT3ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT4ZZ\n- ZZFIT5ZZ\n- ZZFIT6ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ · ZZFIT9ZZ</div>"
+  },
+  {
+    "name": "Test cases",
+    "fields": [
+      "Test cases",
+      "Section",
+      "State the question and describe the comparison.",
+      "Item 1",
+      "Item 2",
+      "Item 3",
+      "Item 4",
+      "Item 5",
+      "Item 6",
+      "Item 7",
+      "Item 8",
+      "Item 9",
+      "Item 10",
+      "Item 11",
+      "Item 12",
+      "Explain the",
+      "main result",
+      "in context.",
+      "Describe what changed.",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "linkSlots": [
+      19,
+      20,
+      21
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"mapping attempts weaktests\">\n<p>ZZFIT2ZZ</p>\n<table>\n<thead>\n<tr>\n<th>ZZFIT3ZZ</th>\n<th>ZZFIT4ZZ</th>\n<th>ZZFIT5ZZ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ZZFIT6ZZ</td>\n<td>ZZFIT7ZZ</td>\n<td>ZZFIT8ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT9ZZ</td>\n<td>ZZFIT10ZZ</td>\n<td>ZZFIT11ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT12ZZ</td>\n<td>ZZFIT13ZZ</td>\n<td>ZZFIT14ZZ</td>\n</tr>\n</tbody>\n</table>\n<p class=\"explain\">ZZFIT15ZZ <strong>ZZFIT16ZZ</strong> ZZFIT17ZZ</p>\n<p class=\"finding\">ZZFIT18ZZ</p>\n</div>\n<div class=\"paperlink\">ZZFIT19ZZ · ZZFIT20ZZ · ZZFIT21ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"mapping attempts weaktests\">\n<p>ZZFIT2ZZ</p>\n\n| ZZFIT3ZZ | ZZFIT4ZZ | ZZFIT5ZZ |\n| --- | --- | --- |\n| ZZFIT6ZZ | ZZFIT7ZZ | ZZFIT8ZZ |\n| ZZFIT9ZZ | ZZFIT10ZZ | ZZFIT11ZZ |\n| ZZFIT12ZZ | ZZFIT13ZZ | ZZFIT14ZZ |\n\n<p class=\"explain\">ZZFIT15ZZ <strong>ZZFIT16ZZ</strong> ZZFIT17ZZ</p>\n<p class=\"finding\">ZZFIT18ZZ</p>\n</div>\n\n<div class=\"paperlink\">ZZFIT19ZZ · ZZFIT20ZZ · ZZFIT21ZZ</div>"
+  },
+  {
+    "name": "Project overview",
+    "fields": [
+      "Project overview",
+      "Section",
+      "Describe what changed.",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1",
+      "Source 2"
+    ],
+    "imageSlots": [
+      5
+    ],
+    "linkSlots": [
+      7,
+      8
+    ],
+    "bold": [
+      3,
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"study lesson fieldstudy workflow\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT2ZZ</p>\n<ul>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"study lesson fieldstudy workflow\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT2ZZ</p>\n\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT5ZZ</div>\n<figcaption>ZZFIT6ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT7ZZ · ZZFIT8ZZ</div>"
+  },
+  {
+    "name": "Task assignment",
+    "fields": [
+      "How should we split the task?",
+      "Planning",
+      "Start with one shared objective.",
+      "Independent work",
+      "Describe a task that can run on its own.",
+      "What needs checking?",
+      "Shared work",
+      "Describe where the tasks meet.",
+      "Who will review the result?",
+      "Agree on",
+      "one final check.",
+      "Source A",
+      "Source B",
+      "Source C"
+    ],
+    "linkSlots": [
+      11,
+      12,
+      13
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"posttraining assignments\">\n<p class=\"intro\">ZZFIT2ZZ</p>\n<div class=\"answers\">\n<div>\n<h3>ZZFIT3ZZ</h3>\n<p>ZZFIT4ZZ</p>\n<div class=\"observation\">ZZFIT5ZZ</div>\n</div>\n<div>\n<h3>ZZFIT6ZZ</h3>\n<p>ZZFIT7ZZ</p>\n<div class=\"observation\">ZZFIT8ZZ</div>\n</div>\n</div>\n<div class=\"explain\">ZZFIT9ZZ <strong>ZZFIT10ZZ</strong></div>\n</div>\n<div class=\"paperlink\">ZZFIT11ZZ · ZZFIT12ZZ · ZZFIT13ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"posttraining assignments\">\n<p class=\"intro\">ZZFIT2ZZ</p>\n<div class=\"answers\">\n<div>\n<h3>ZZFIT3ZZ</h3>\n<p>ZZFIT4ZZ</p>\n<div class=\"observation\">ZZFIT5ZZ</div>\n</div>\n<div>\n<h3>ZZFIT6ZZ</h3>\n<p>ZZFIT7ZZ</p>\n<div class=\"observation\">ZZFIT8ZZ</div>\n</div>\n</div>\n<div class=\"explain\">ZZFIT9ZZ <strong>ZZFIT10ZZ</strong></div>\n</div>\n\n<div class=\"paperlink\">ZZFIT11ZZ · ZZFIT12ZZ · ZZFIT13ZZ</div>"
+  },
+  {
+    "name": "Verification example",
+    "fields": [
+      "Verification example",
+      "Section",
+      "Describe what changed.",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "What result would change your mind?",
+      "Add a figure",
+      "What should the reader notice?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      6
+    ],
+    "linkSlots": [
+      8,
+      9,
+      10
+    ],
+    "bold": [
+      3,
+      5
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"study lesson fieldstudy workflow verification\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT2ZZ</p>\n<ul>\n<li>ZZFIT3ZZ</li>\n<li>ZZFIT4ZZ</li>\n<li>ZZFIT5ZZ</li>\n</ul>\n</div>\n<figure>\n<div class=\"slot\">ZZFIT6ZZ</div>\n<figcaption>ZZFIT7ZZ</figcaption>\n</figure>\n</div>\n<div class=\"paperlink\">ZZFIT8ZZ · ZZFIT9ZZ · ZZFIT10ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"study lesson fieldstudy workflow verification\">\n<div class=\"points\">\n<p class=\"question\">ZZFIT2ZZ</p>\n\n- ZZFIT3ZZ\n- ZZFIT4ZZ\n- ZZFIT5ZZ\n\n</div>\n<figure>\n<div class=\"slot\">ZZFIT6ZZ</div>\n<figcaption>ZZFIT7ZZ</figcaption>\n</figure>\n</div>\n\n<div class=\"paperlink\">ZZFIT8ZZ · ZZFIT9ZZ · ZZFIT10ZZ</div>"
+  },
+  {
+    "name": "Instructions table",
+    "fields": [
+      "Instructions table",
+      "Section",
+      "State the question and describe the comparison.",
+      "Item 1",
+      "Item 2",
+      "Item 3",
+      "Item 4",
+      "Item 5",
+      "Item 6",
+      "Item 7",
+      "Item 8",
+      "Explain the",
+      "Describe what changed.",
+      "main result",
+      "Describe what changed.",
+      "Source 1",
+      "Source 2",
+      "Source 3",
+      "Source 4"
+    ],
+    "linkSlots": [
+      15,
+      16,
+      17,
+      18
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"mapping attempts agentfiles\">\n<p>ZZFIT2ZZ</p>\n<table>\n<thead>\n<tr>\n<th>ZZFIT3ZZ</th>\n<th>ZZFIT4ZZ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ZZFIT5ZZ</td>\n<td>ZZFIT6ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT7ZZ</td>\n<td>ZZFIT8ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT9ZZ</td>\n<td>ZZFIT10ZZ</td>\n</tr>\n</tbody>\n</table>\n<p class=\"explain\">ZZFIT11ZZ</p>\n<p class=\"finding\">ZZFIT12ZZ <strong>ZZFIT13ZZ</strong>ZZFIT14ZZ</p>\n</div>\n<div class=\"paperlink\">ZZFIT15ZZ · ZZFIT16ZZ · ZZFIT17ZZ · ZZFIT18ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"mapping attempts agentfiles\">\n<p>ZZFIT2ZZ</p>\n\n| ZZFIT3ZZ | ZZFIT4ZZ |\n| --- | --- |\n| ZZFIT5ZZ | ZZFIT6ZZ |\n| ZZFIT7ZZ | ZZFIT8ZZ |\n| ZZFIT9ZZ | ZZFIT10ZZ |\n\n<p class=\"explain\">ZZFIT11ZZ</p>\n<p class=\"finding\">ZZFIT12ZZ <strong>ZZFIT13ZZ</strong>ZZFIT14ZZ</p>\n</div>\n\n<div class=\"paperlink\">ZZFIT15ZZ · ZZFIT16ZZ · ZZFIT17ZZ · ZZFIT18ZZ</div>"
+  },
+  {
+    "name": "First project",
+    "fields": [
+      "First project",
+      "Section",
+      "State the question and describe the comparison.",
+      "Add a figure",
+      "What question does the figure address?",
+      "How did the researchers test the idea?",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "imageSlots": [
+      3
+    ],
+    "linkSlots": [
+      6,
+      7,
+      8
+    ],
+    "bold": [
+      4
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"study experiment hoverflight\">\n<p class=\"setup\">ZZFIT2ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT3ZZ</div>\n</figure>\n<div class=\"points\">\n<ul>\n<li>ZZFIT4ZZ</li>\n<li>ZZFIT5ZZ</li>\n</ul>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ · ZZFIT8ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"study experiment hoverflight\">\n<p class=\"setup\">ZZFIT2ZZ</p>\n<figure>\n<div class=\"slot\">ZZFIT3ZZ</div>\n</figure>\n<div class=\"points\">\n\n- ZZFIT4ZZ\n- ZZFIT5ZZ\n\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT6ZZ · ZZFIT7ZZ · ZZFIT8ZZ</div>"
+  },
+  {
+    "name": "Paired plots",
+    "fields": [
+      "Two views of the same result",
+      "Evidence",
+      "Look for the same pattern in both figures.",
+      "First view",
+      "First figure",
+      "What does this view highlight?",
+      "Second view",
+      "Second figure",
+      "What does this view hide?",
+      "Source A",
+      "Source B",
+      "Source C"
+    ],
+    "imageSlots": [
+      4,
+      7
+    ],
+    "linkSlots": [
+      9,
+      10,
+      11
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"posttraining flightplots\">\n<p class=\"intro\">ZZFIT2ZZ</p>\n<div class=\"comparisons\">\n<figure>\n<h3>ZZFIT3ZZ</h3>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n<figure>\n<h3>ZZFIT6ZZ</h3>\n<div class=\"slot\">ZZFIT7ZZ</div>\n<figcaption>ZZFIT8ZZ</figcaption>\n</figure>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT9ZZ · ZZFIT10ZZ · ZZFIT11ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"posttraining flightplots\">\n<p class=\"intro\">ZZFIT2ZZ</p>\n<div class=\"comparisons\">\n<figure>\n<h3>ZZFIT3ZZ</h3>\n<div class=\"slot\">ZZFIT4ZZ</div>\n<figcaption>ZZFIT5ZZ</figcaption>\n</figure>\n<figure>\n<h3>ZZFIT6ZZ</h3>\n<div class=\"slot\">ZZFIT7ZZ</div>\n<figcaption>ZZFIT8ZZ</figcaption>\n</figure>\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT9ZZ · ZZFIT10ZZ · ZZFIT11ZZ</div>"
+  },
+  {
+    "name": "Research question",
+    "fields": [
+      "Research question",
+      "Section",
+      "State the question and describe the comparison.",
+      "Item 1",
+      "Item 2",
+      "Item 3",
+      "Item 4",
+      "Item 5",
+      "Item 6",
+      "Item 7",
+      "Item 8",
+      "Describe what changed.",
+      "Source 1",
+      "Source 2",
+      "Source 3"
+    ],
+    "linkSlots": [
+      12,
+      13,
+      14
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"mapping attempts firstquestion\">\n<p>ZZFIT2ZZ</p>\n<table>\n<thead>\n<tr>\n<th>ZZFIT3ZZ</th>\n<th>ZZFIT4ZZ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ZZFIT5ZZ</td>\n<td>ZZFIT6ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT7ZZ</td>\n<td>ZZFIT8ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT9ZZ</td>\n<td>ZZFIT10ZZ</td>\n</tr>\n</tbody>\n</table>\n<p class=\"finding\">ZZFIT11ZZ</p>\n</div>\n<div class=\"paperlink\">ZZFIT12ZZ · ZZFIT13ZZ · ZZFIT14ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"mapping attempts firstquestion\">\n<p>ZZFIT2ZZ</p>\n\n| ZZFIT3ZZ | ZZFIT4ZZ |\n| --- | --- |\n| ZZFIT5ZZ | ZZFIT6ZZ |\n| ZZFIT7ZZ | ZZFIT8ZZ |\n| ZZFIT9ZZ | ZZFIT10ZZ |\n\n<p class=\"finding\">ZZFIT11ZZ</p>\n</div>\n\n<div class=\"paperlink\">ZZFIT12ZZ · ZZFIT13ZZ · ZZFIT14ZZ</div>"
+  },
+  {
+    "name": "Decision criteria",
+    "fields": [
+      "How do we choose?",
+      "Decision",
+      "Compare the options using the same criteria.",
+      "Option A",
+      "Describe the first option.",
+      "What could rule it out?",
+      "Option B",
+      "Describe the second option.",
+      "What could rule it out?",
+      "Which",
+      "criterion",
+      "matters most?",
+      "Source A",
+      "Source B",
+      "Source C"
+    ],
+    "linkSlots": [
+      12,
+      13,
+      14
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"posttraining assignments gradadvice\">\n<p class=\"intro\">ZZFIT2ZZ</p>\n<div class=\"answers\">\n<div>\n<h3>ZZFIT3ZZ</h3>\n<p>ZZFIT4ZZ</p>\n<div class=\"observation\">ZZFIT5ZZ</div>\n</div>\n<div>\n<h3>ZZFIT6ZZ</h3>\n<p>ZZFIT7ZZ</p>\n<div class=\"observation\">ZZFIT8ZZ</div>\n</div>\n</div>\n<div class=\"explain\">ZZFIT9ZZ <strong>ZZFIT10ZZ</strong> ZZFIT11ZZ</div>\n</div>\n<div class=\"paperlink\">ZZFIT12ZZ · ZZFIT13ZZ · ZZFIT14ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"posttraining assignments gradadvice\">\n<p class=\"intro\">ZZFIT2ZZ</p>\n<div class=\"answers\">\n<div>\n<h3>ZZFIT3ZZ</h3>\n<p>ZZFIT4ZZ</p>\n<div class=\"observation\">ZZFIT5ZZ</div>\n</div>\n<div>\n<h3>ZZFIT6ZZ</h3>\n<p>ZZFIT7ZZ</p>\n<div class=\"observation\">ZZFIT8ZZ</div>\n</div>\n</div>\n<div class=\"explain\">ZZFIT9ZZ <strong>ZZFIT10ZZ</strong> ZZFIT11ZZ</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT12ZZ · ZZFIT13ZZ · ZZFIT14ZZ</div>"
+  },
+  {
+    "name": "Resource list",
+    "fields": [
+      "Further reading",
+      "Resources",
+      "Choose one resource to explore this week.",
+      "Topic",
+      "Resource",
+      "Why read it?",
+      "Topic 1",
+      "Link 1",
+      "Explain what the reader can learn.",
+      "Topic 2",
+      "Link 2",
+      "Explain what the reader can learn.",
+      "Topic 3",
+      "Link 3",
+      "Explain what the reader can learn.",
+      "Topic 4",
+      "Link 4",
+      "Explain what the reader can learn.",
+      "Topic 5",
+      "Link 5",
+      "Explain what the reader can learn.",
+      "Topic 6",
+      "Link 6",
+      "Explain what the reader can learn.",
+      "Topic 7",
+      "Link 7",
+      "Explain what the reader can learn."
+    ],
+    "linkSlots": [
+      7,
+      10,
+      13,
+      16,
+      19,
+      22,
+      25
+    ],
+    "html": "<section class=\"slide slide--content\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"mapping followresearch\">\n<p>ZZFIT2ZZ</p>\n<table>\n<thead>\n<tr>\n<th>ZZFIT3ZZ</th>\n<th>ZZFIT4ZZ</th>\n<th>ZZFIT5ZZ</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ZZFIT6ZZ</td>\n<td>ZZFIT7ZZ</td>\n<td>ZZFIT8ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT9ZZ</td>\n<td>ZZFIT10ZZ</td>\n<td>ZZFIT11ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT12ZZ</td>\n<td>ZZFIT13ZZ</td>\n<td>ZZFIT14ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT15ZZ</td>\n<td>ZZFIT16ZZ</td>\n<td>ZZFIT17ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT18ZZ</td>\n<td>ZZFIT19ZZ</td>\n<td>ZZFIT20ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT21ZZ</td>\n<td>ZZFIT22ZZ</td>\n<td>ZZFIT23ZZ</td>\n</tr>\n<tr>\n<td>ZZFIT24ZZ</td>\n<td>ZZFIT25ZZ</td>\n<td>ZZFIT26ZZ</td>\n</tr>\n</tbody>\n</table>\n</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"mapping followresearch\">\n<p>ZZFIT2ZZ</p>\n\n| ZZFIT3ZZ | ZZFIT4ZZ | ZZFIT5ZZ |\n| --- | --- | --- |\n| ZZFIT6ZZ | ZZFIT7ZZ | ZZFIT8ZZ |\n| ZZFIT9ZZ | ZZFIT10ZZ | ZZFIT11ZZ |\n| ZZFIT12ZZ | ZZFIT13ZZ | ZZFIT14ZZ |\n| ZZFIT15ZZ | ZZFIT16ZZ | ZZFIT17ZZ |\n| ZZFIT18ZZ | ZZFIT19ZZ | ZZFIT20ZZ |\n| ZZFIT21ZZ | ZZFIT22ZZ | ZZFIT23ZZ |\n| ZZFIT24ZZ | ZZFIT25ZZ | ZZFIT26ZZ |\n\n</div>"
+  },
+  {
+    "name": "Project timeline",
+    "fields": [
+      "From question to paper",
+      "Research project",
+      "Project launch",
+      "Week 1",
+      "What do we want to learn?",
+      "Study design",
+      "Question",
+      "Name a measurable outcome.",
+      "Baseline",
+      "Pick a simple method to compare against.",
+      "Test",
+      "Decide what a useful difference would be.",
+      "Data collection",
+      "Source",
+      "Identify where each observation comes from.",
+      "Quality",
+      "Check missing values and unusual cases.",
+      "Holdout",
+      "Keep a separate set for evaluation.",
+      "Baseline",
+      "Week 2",
+      "Prototype",
+      "First run",
+      "Measure how well the simplest model performs.",
+      "Pilot",
+      "Week 3",
+      "Small sample",
+      "Early feedback",
+      "Inspect individual errors before scaling up.",
+      "Photo",
+      "Reviewer",
+      "Experiment",
+      "Week 4",
+      "Full run",
+      "Held-out data",
+      "Compare both approaches using the same test set.",
+      "Review",
+      "Week 5",
+      "Discussion",
+      "Check that a teammate can reproduce the results.",
+      "Photo",
+      "Coauthor",
+      "Paper",
+      "Week 6",
+      "Final draft",
+      "Report the main result and explain where the method fails.",
+      "Project notes"
+    ],
+    "imageSlots": [
+      29,
+      40
+    ],
+    "linkSlots": [
+      19,
+      24,
+      30,
+      31,
+      41,
+      46
+    ],
+    "html": "<section class=\"slide slide--content\" data-fragment-count=\"5\">\n<h2>ZZFIT0ZZ</h2>\n<div class=\"slide-content\"><div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"career-map\">\n<div class=\"station origin\">\n<h3>ZZFIT2ZZ</h3>\n<div class=\"tenure\">ZZFIT3ZZ</div>\n<p class=\"role\">ZZFIT4ZZ</p>\n</div>\n<div class=\"track track-left\">\n<h3>ZZFIT5ZZ</h3>\n<ul>\n<li>ZZFIT6ZZ<small>ZZFIT7ZZ</small></li>\n<li>ZZFIT8ZZ<small>ZZFIT9ZZ</small></li>\n<li>ZZFIT10ZZ<small>ZZFIT11ZZ</small></li>\n</ul>\n</div>\n<div class=\"track track-right\">\n<h3>ZZFIT12ZZ</h3>\n<ul>\n<li>ZZFIT13ZZ<small>ZZFIT14ZZ</small></li>\n<li>ZZFIT15ZZ<small>ZZFIT16ZZ</small></li>\n<li>ZZFIT17ZZ<small>ZZFIT18ZZ</small></li>\n</ul>\n</div>\n<div class=\"station step-one fragment\" data-fragment-index=\"1\">\n<h3>ZZFIT19ZZ</h3>\n<div class=\"tenure\">ZZFIT20ZZ</div>\n<p class=\"role\">ZZFIT21ZZ <span class=\"worktype\">ZZFIT22ZZ</span></p>\n<p class=\"work\">ZZFIT23ZZ</p>\n</div>\n<div class=\"station step-two fragment\" data-fragment-index=\"2\">\n<h3>ZZFIT24ZZ</h3>\n<div class=\"tenure\">ZZFIT25ZZ</div>\n<p class=\"role\">ZZFIT26ZZ <span class=\"worktype\">ZZFIT27ZZ</span></p>\n<p class=\"work\">ZZFIT28ZZ</p>\n<div class=\"meeting\">\n<div class=\"headshot\">\n<div class=\"slot\">ZZFIT29ZZ</div>\n</div>\n<span class=\"contact-label\">ZZFIT30ZZ</span>\n</div>\n</div>\n<div class=\"station step-three fragment\" data-fragment-index=\"3\">\n<h3>ZZFIT31ZZ</h3>\n<div class=\"tenure\">ZZFIT32ZZ</div>\n<p class=\"role\">ZZFIT33ZZ <span class=\"worktype\">ZZFIT34ZZ</span></p>\n<p class=\"work\">ZZFIT35ZZ</p>\n</div>\n<div class=\"station step-four fragment\" data-fragment-index=\"4\">\n<h3>ZZFIT36ZZ</h3>\n<div class=\"tenure\">ZZFIT37ZZ</div>\n<p class=\"role\">ZZFIT38ZZ</p>\n<p class=\"work\">ZZFIT39ZZ</p>\n<div class=\"meeting\">\n<div class=\"headshot\">\n<div class=\"slot\">ZZFIT40ZZ</div>\n</div>\n<span class=\"contact-label\">ZZFIT41ZZ</span>\n</div>\n</div>\n<div class=\"station step-five fragment\" data-fragment-index=\"5\">\n<h3>ZZFIT42ZZ</h3>\n<div class=\"tenure\">ZZFIT43ZZ</div>\n<p class=\"role\">ZZFIT44ZZ</p>\n<p class=\"work\">ZZFIT45ZZ</p>\n</div>\n</div>\n<div class=\"paperlink\">ZZFIT46ZZ</div></div>\n</section>",
+    "md": "## ZZFIT0ZZ\n\n<div class=\"openchapter\">ZZFIT1ZZ</div>\n<div class=\"career-map\">\n<div class=\"station origin\">\n<h3>ZZFIT2ZZ</h3>\n<div class=\"tenure\">ZZFIT3ZZ</div>\n<p class=\"role\">ZZFIT4ZZ</p>\n</div>\n<div class=\"track track-left\">\n<h3>ZZFIT5ZZ</h3>\n<ul>\n<li>ZZFIT6ZZ<small>ZZFIT7ZZ</small></li>\n<li>ZZFIT8ZZ<small>ZZFIT9ZZ</small></li>\n<li>ZZFIT10ZZ<small>ZZFIT11ZZ</small></li>\n</ul>\n</div>\n<div class=\"track track-right\">\n<h3>ZZFIT12ZZ</h3>\n<ul>\n<li>ZZFIT13ZZ<small>ZZFIT14ZZ</small></li>\n<li>ZZFIT15ZZ<small>ZZFIT16ZZ</small></li>\n<li>ZZFIT17ZZ<small>ZZFIT18ZZ</small></li>\n</ul>\n</div>\n<div class=\"station step-one fragment\" data-colloquium-fragment=\"1\">\n<h3>ZZFIT19ZZ</h3>\n<div class=\"tenure\">ZZFIT20ZZ</div>\n<p class=\"role\">ZZFIT21ZZ <span class=\"worktype\">ZZFIT22ZZ</span></p>\n<p class=\"work\">ZZFIT23ZZ</p>\n</div>\n<div class=\"station step-two fragment\" data-colloquium-fragment=\"1\">\n<h3>ZZFIT24ZZ</h3>\n<div class=\"tenure\">ZZFIT25ZZ</div>\n<p class=\"role\">ZZFIT26ZZ <span class=\"worktype\">ZZFIT27ZZ</span></p>\n<p class=\"work\">ZZFIT28ZZ</p>\n<div class=\"meeting\">\n<div class=\"headshot\">\n<div class=\"slot\">ZZFIT29ZZ</div>\n</div>\n<span class=\"contact-label\">ZZFIT30ZZ</span>\n</div>\n</div>\n<div class=\"station step-three fragment\" data-colloquium-fragment=\"1\">\n<h3>ZZFIT31ZZ</h3>\n<div class=\"tenure\">ZZFIT32ZZ</div>\n<p class=\"role\">ZZFIT33ZZ <span class=\"worktype\">ZZFIT34ZZ</span></p>\n<p class=\"work\">ZZFIT35ZZ</p>\n</div>\n<div class=\"station step-four fragment\" data-colloquium-fragment=\"1\">\n<h3>ZZFIT36ZZ</h3>\n<div class=\"tenure\">ZZFIT37ZZ</div>\n<p class=\"role\">ZZFIT38ZZ</p>\n<p class=\"work\">ZZFIT39ZZ</p>\n<div class=\"meeting\">\n<div class=\"headshot\">\n<div class=\"slot\">ZZFIT40ZZ</div>\n</div>\n<span class=\"contact-label\">ZZFIT41ZZ</span>\n</div>\n</div>\n<div class=\"station step-five fragment\" data-colloquium-fragment=\"1\">\n<h3>ZZFIT42ZZ</h3>\n<div class=\"tenure\">ZZFIT43ZZ</div>\n<p class=\"role\">ZZFIT44ZZ</p>\n<p class=\"work\">ZZFIT45ZZ</p>\n</div>\n</div>\n\n<div class=\"paperlink\">ZZFIT46ZZ</div>"
+  }
+]

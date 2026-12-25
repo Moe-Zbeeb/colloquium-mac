@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "at": 0,
+  "slides": [
+    {
+      "layout": 0,
+      "fields": [
+        "The math of",
+        "a bike commute",
+        "2026",
+        "Modeling workshop",
+        "How long will it take to ride six kilometers?",
+        "Alex Rivera",
+        "alex@example.org"
+      ],
+      "links": {},
+      "images": {},
+      "notes": "Use the same route throughout this example."
+    },
+    {
+      "layout": 3,
+      "fields": [
+        "Why the same ride takes longer",
+        "A commute has two parts. You spend time",
+        "riding and waiting.",
+        "Time in motion",
+        "On a clear stretch, your speed and the route length tell you how long you’ll ride.",
+        "Time at a standstill",
+        "At a red light, the clock keeps running even when the bike stops."
+      ],
+      "links": {},
+      "images": {},
+      "notes": "Ask what a bike computer counts when it pauses automatically."
+    },
+    {
+      "layout": 6,
+      "fields": [
+        "Estimating the trip in minutes",
+        "T = 60\\,\\frac{d}{v} + s",
+        "d",
+        "Distance",
+        "Kilometers along the route",
+        "v",
+        "Riding speed",
+        "Kilometers per hour",
+        "s",
+        "Stops",
+        "Minutes spent waiting"
+      ],
+      "links": {},
+      "images": {},
+      "notes": "Distance divided by speed gives hours. Multiplying by 60 converts those hours to minutes."
+    },
+    {
+      "layout": 7,
+      "fields": [
+        "When will you arrive?",
+        "The ride",
+        "You leave at 8 a.m. and ride 6 km at 18 km/h. You wait 4 minutes at red lights.",
+        "Your estimate",
+        "Will you make an 8:25 meeting?",
+        "Arrival time",
+        "8:24 a.m. The ride takes 20 minutes and the stops add 4 minutes."
+      ],
+      "links": {},
+      "images": {},
+      "notes": "Pause for a prediction before revealing the arrival time."
+    },
+    {
+      "layout": 8,
+      "fields": [
+        "What if you hit another red light?",
+        "Python",
+        "def trip_minutes(km, speed, stops):\n    return 60 * km / speed + stops\n\ntrip_minutes(6, 18, 4)",
+        "One more stop",
+        "Change the last argument from 4 to 6.",
+        "The result",
+        "A 26-minute trip puts you one minute late for the meeting."
+      ],
+      "links": {},
+      "images": {},
+      "notes": "The last argument is the total number of minutes spent waiting."
+    },
+    {
+      "layout": 11,
+      "fields": [
+        "Three rides on the same route",
+        "Each ride covers 6 km at 18 km/h while moving.",
+        "Ride",
+        "Riding time",
+        "Waiting time",
+        "Total time",
+        "Monday",
+        "20 min",
+        "2 min",
+        "22 min",
+        "Tuesday",
+        "20 min",
+        "4 min",
+        "24 min",
+        "Wednesday",
+        "20 min",
+        "6 min",
+        "26 min",
+        "On Wednesday, the extra wait costs you the meeting’s first minute.",
+        "Illustrative data for this example"
+      ],
+      "links": {},
+      "images": {},
+      "notes": "Only the waiting time changes in this comparison."
+    },
+    {
+      "layout": 12,
+      "fields": [
+        "How much time should you allow?",
+        "For the ride",
+        "At this speed, you need 20 minutes to pedal the route.",
+        "For the stops",
+        "The longest wait in these three examples adds 6 minutes.",
+        "For the next trip",
+        "Leaving at 7:59 would cover all three rides. A longer wait could still make you late."
+      ],
+      "links": {},
+      "images": {},
+      "notes": "Three examples do not establish an upper bound on delays."
+    },
+    {
+      "layout": 14,
+      "fields": [
+        "Questions?",
+        "Alex Rivera",
+        "alex@example.org"
+      ],
+      "links": {},
+      "images": {},
+      "notes": "Discuss what might change on a rainy day."
+    }
+  ]
+}
