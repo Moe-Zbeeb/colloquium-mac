@@ -6,6 +6,8 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parent.parent
 vendor = root / "Vendor"
+upstream = vendor / "Colloquium"
+default_theme = upstream / "colloquium/themes/default"
 library = root / "Library"
 editor = root / "Editor"
 
@@ -37,19 +39,18 @@ def styles(theme, assets):
         raise ValueError("Missing inline math font")
     for name, data in assets.items():
         theme = theme.replace("assets/" + name, data)
-    return "\n".join([css, read(vendor / "Colloquium/theme.css"), theme])
+    return "\n".join([css, read(default_theme / "theme.css"), theme])
 
 
 def notices():
-    paths = [vendor / name / "LICENSE.txt" for name in ["Colloquium", "KaTeX", "Highlight"]]
+    paths = [upstream / "LICENSE", vendor / "KaTeX/LICENSE.txt", vendor / "Highlight/LICENSE.txt"]
     licenses = {p.parent.name + "-LICENSE.txt": read(p) for p in paths}
     licenses.update({p.name: read(p) for p in sorted((vendor / "Fonts").glob("*-OFL.txt"))})
     return licenses
 
 
 def player():
-    runtime = vendor / "Colloquium"
-    navigation = read(runtime / "presentation.js").replace(
+    navigation = read(default_theme / "presentation.js").replace(
         " + this._getSlideTitle(slide, i) + ",
         " + this._getSlideTitle(slide, i).replaceAll('&', '&amp;').replaceAll('<', '&lt;') + ",
     )
@@ -64,7 +65,7 @@ def player():
     <div class="colloquium-progress-bar" style="width: 0%"></div>
 </div>
 """
-    return controls + script(navigation) + script(read(runtime / "render.js")) + "</body>\n</html>\n"
+    return controls + script(navigation) + script(read(vendor / "ColloquiumRender.js")) + "</body>\n</html>\n"
 
 
 def prepare(destination):

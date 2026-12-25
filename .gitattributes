@@ -3,3 +3,5 @@ Vendor/** linguist-vendored
 *.icns binary
 *.png binary
 *.woff2 binary
+
+Vendor/Colloquium/** -text -whitespace

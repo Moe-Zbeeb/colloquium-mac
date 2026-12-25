@@ -69,4 +69,4 @@ The app uses one WebKit view, renders thumbnails near the visible area, and rend
 
 This independent Mac editor uses the presentation engine and theme from [Nathan Lambert’s Colloquium](https://github.com/natolambert/colloquium). The upstream project maintains the Markdown CLI.
 
-Bundled components include [Colloquium 0.3.1](Vendor/Colloquium/LICENSE.txt), [KaTeX 0.16.21](Vendor/KaTeX/LICENSE.txt), [Highlight.js 11.11.1](Vendor/Highlight/LICENSE.txt), [Poppins](Vendor/Fonts/Poppins-OFL.txt) and [Rubik](Vendor/Fonts/Rubik-OFL.txt). Their license notices are included in the repository and the HTML and source exports.
+Bundled components include [Colloquium 0.3.1](Vendor/Colloquium/LICENSE), [KaTeX 0.16.21](Vendor/KaTeX/LICENSE.txt), [Highlight.js 11.11.1](Vendor/Highlight/LICENSE.txt), [Poppins](Vendor/Fonts/Poppins-OFL.txt) and [Rubik](Vendor/Fonts/Rubik-OFL.txt). Their license notices are included in the repository and the HTML and source exports.
