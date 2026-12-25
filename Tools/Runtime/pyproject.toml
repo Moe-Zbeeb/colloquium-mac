@@ -1,0 +1,27 @@
+[project]
+name = "colloquium-mac-runtime"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "colloquium[pptx]==0.3.1",
+    "pyinstaller>=6.16,<7",
+]
+
+[tool.uv]
+package = false
+constraint-dependencies = [
+    "latexcodec==3.0.1",
+    "lxml==6.1.0",
+    "markdown-it-py==4.0.0",
+    "mdit-py-plugins==0.5.0",
+    "mdurl==0.1.2",
+    "pillow==13.0.0",
+    "pybtex==0.25.1",
+    "python-pptx==1.0.2",
+    "pyyaml==6.0.3",
+    "typing-extensions==4.15.0",
+    "xlsxwriter==3.2.9",
+]
+
+[tool.uv.sources]
+colloquium = { path = "../../Vendor/Colloquium", editable = true }

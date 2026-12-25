@@ -45,7 +45,7 @@ Speaker notes stay in the editable document. Export HTML or PDF to share the pre
 
 ## Build from source
 
-Use macOS 14 or later, the Xcode Command Line Tools and Python 3.9 or later. The build uses the standard Python library and bundled runtime assets.
+Use macOS 14 or later, the Xcode Command Line Tools and [uv](https://docs.astral.sh/uv/getting-started/installation/). The build obtains a managed Python and locked dependencies for the bundled CLI. The downloaded app includes everything needed to build Markdown.
 
 ~~~sh
 git clone https://github.com/Moe-Zbeeb/colloquium-mac.git
@@ -67,6 +67,6 @@ The app uses one WebKit view, renders thumbnails near the visible area, and rend
 
 ## Credits
 
-This independent Mac editor uses the presentation engine and theme from [Nathan Lambert’s Colloquium](https://github.com/natolambert/colloquium). The upstream project maintains the Markdown CLI.
+This independent Mac editor uses the presentation engine and theme from [Nathan Lambert’s Colloquium](https://github.com/natolambert/colloquium). The app includes the upstream [Markdown CLI and examples](Vendor/README.md).
 
 Bundled components include [Colloquium 0.3.1](Vendor/Colloquium/LICENSE), [KaTeX 0.16.21](Vendor/KaTeX/LICENSE.txt), [Highlight.js 11.11.1](Vendor/Highlight/LICENSE.txt), [Poppins](Vendor/Fonts/Poppins-OFL.txt) and [Rubik](Vendor/Fonts/Rubik-OFL.txt). Their license notices are included in the repository and the HTML and source exports.

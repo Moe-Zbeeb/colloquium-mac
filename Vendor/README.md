@@ -12,4 +12,4 @@ Run the upstream suite from the repository root with [uv](https://docs.astral.sh
 UV_PROJECT_ENVIRONMENT="$PWD/.build/upstream" uv run --directory Vendor/Colloquium --locked --extra dev --extra pptx --python 3.12 pytest -q
 ```
 
-For an update, compare new upstream files and dependencies, refresh the runtime lock, run both test suites and update this revision. The [MIT license](Colloquium/LICENSE) travels with the library.
+The builder verifies the 73 original files against [their checksums](Colloquium.sha256). For an update, compare new upstream files and dependencies, refresh this manifest and the runtime lock, run both test suites and update this revision. The [MIT license](Colloquium/LICENSE) travels with the library.
