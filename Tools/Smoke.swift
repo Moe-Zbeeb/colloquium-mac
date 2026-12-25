@@ -39,8 +39,22 @@ extension Studio {
       try await execute("document.getElementById('palette').close()")
       try await execute("studio.select(3); studio.command('play')")
       try await check("document.querySelector('#player .fragment:not(.visible)')")
-      try await execute("studio.advance(1)")
+      try await execute(
+        """
+        document.getElementById('screen').dispatchEvent(new PointerEvent('pointermove',{clientY:innerHeight-20}))
+        """)
+      try await check("!document.getElementById('transport').hidden")
+      try await execute("document.getElementById('step-next').click()")
       try await check("document.querySelector('#player .fragment.visible')")
+      try await execute("document.getElementById('blank').click()")
+      try await check(
+        "!document.getElementById('resume').hidden && document.getElementById('transport').hidden")
+      try await execute(
+        "document.body.dispatchEvent(new KeyboardEvent('keydown',{key:'b', bubbles:true}))")
+      try await check(
+        "document.getElementById('resume').hidden && document.querySelector('#player .fragment.visible')"
+      )
+      try await check("document.getElementById('play-count').textContent==='4 / 8'")
       try await execute("studio.advance(-1); studio.command('stop'); studio.command('dupe')")
       try await check("studio.metadata().count===9")
       try await execute("studio.command('undo'); studio.command('redo'); studio.command('remove')")

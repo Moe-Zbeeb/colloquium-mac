@@ -8,7 +8,19 @@
 <style>@UI@</style>
 </head>
 <body class="studio">
-<div id="screen" hidden><div id="player" class="sheet"></div><div id="zoom" hidden></div><div id="jump" hidden></div></div>
+<div id="screen" hidden>
+  <div id="player" class="sheet"></div>
+  <div id="zoom" hidden></div>
+  <div id="jump" hidden></div>
+  <div id="transport" role="group" aria-label="Presentation controls" hidden>
+    <button id="step-back" aria-label="Previous step" title="Previous step (←)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+    <output id="play-count" aria-label="Slide number" title="Type a slide number and press Return"></output>
+    <button id="step-next" aria-label="Next step" title="Next step (→)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+    <button id="blank" title="Blank the screen (B)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h15v13M17 18H3V7M9 21h6M12 18v3M2 2l20 20"/></svg>Blank</button>
+    <button id="end-show" title="End show (Esc)">End show</button>
+  </div>
+  <button id="resume" aria-label="Resume presentation" hidden></button>
+</div>
 <header id="mast">
   <div class="brand"><img src="Badge.png" width="34" height="34" alt=""><b id="docname">Colloquium</b></div>
   <div class="edit-history">

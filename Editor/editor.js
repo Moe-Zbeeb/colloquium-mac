@@ -700,6 +700,7 @@ let position=0
 let fragment=0
 let jump=''
 let jumpTimer
+let controlsTimer
 let ready=false
 let notesRow=null
 function lazy(root,library){
@@ -823,6 +824,48 @@ function fragments(){
 }
 function reveal(){
   for(const node of fragments()) node.classList.toggle('visible',Number(node.dataset.fragmentIndex)<=fragment)
+  el('step-back').disabled=position===0 && fragment===0
+  el('play-count').textContent=(position+1)+' / '+slides.length
+}
+function hideControls(){
+  clearTimeout(controlsTimer)
+  el('transport').hidden=true
+}
+function showControls(){
+  if(!playing || !el('resume').hidden || !el('zoom').hidden || jump) return
+  clearTimeout(controlsTimer)
+  el('transport').hidden=false
+  controlsTimer=setTimeout(()=>{
+    if(!el('transport').matches(':hover,:focus-within')) hideControls()
+  },2400)
+}
+function cancelJump(){
+  clearTimeout(jumpTimer)
+  jump=''
+  el('jump').hidden=true
+}
+function blankScreen(blank){
+  cancelJump()
+  hideControls()
+  clearZoom()
+  el('resume').hidden=!blank
+  el('player').style.visibility=blank?'hidden':''
+}
+el('screen').onpointermove=e=>{
+  if(e.clientY>innerHeight-145) showControls()
+}
+el('transport').onpointerleave=showControls
+el('transport').onfocusout=showControls
+el('transport').onclick=e=>{
+  e.stopPropagation()
+  const button=e.target.closest('button')
+  if(!button) return
+  const action=button.id
+  button.blur()
+  if(action==='step-back') advance(-1)
+  if(action==='step-next') advance(1)
+  if(action==='blank') blankScreen(true)
+  if(action==='end-show') send('stop')
 }
 function show(index,complete=false){
   if(index<0 || index>=slides.length)return
@@ -854,10 +897,7 @@ function stop(){
   if(playing) at=position
   playing=false
   printing=false
-  clearTimeout(jumpTimer)
-  jump=''
-  el('jump').hidden=true
-  clearZoom()
+  blankScreen(false)
   el('screen').hidden=true
   el('player').replaceChildren()
   document.body.classList.remove('showing','printing')
@@ -866,6 +906,8 @@ function stop(){
 }
 function advance(step,skip=false){
   if(!playing)return
+  cancelJump()
+  if(!el('resume').hidden){blankScreen(false);return}
   if(!el('zoom').hidden){clearZoom();return}
   if(!skip && fragment+step>=0 && fragment+step<=fragments().length){
     fragment+=step
@@ -874,15 +916,26 @@ function advance(step,skip=false){
   else show(position+step,step<0 || skip)
 }
 function goNumber(){
-  clearTimeout(jumpTimer)
   if(jump) show(Number(jump)-1)
-  jump=''
-  el('jump').hidden=true
+  cancelJump()
 }
 function playerKey(e){
-  if(!playing || e.metaKey || e.ctrlKey) return
+  if(!playing || e.metaKey || e.ctrlKey || e.altKey) return
+  if(e.key==='Tab'){
+    if(el('resume').hidden) showControls()
+    return
+  }
+  if(e.target.closest?.('#transport button') && ['Enter',' '].includes(e.key)) return
   e.preventDefault()
+  hideControls()
+  if(e.key.toLowerCase()==='b' && !e.repeat) return blankScreen(el('resume').hidden)
+  if(!el('resume').hidden){
+    if(e.key==='Escape') return send('stop')
+    if(['Enter',' ','ArrowLeft','ArrowRight'].includes(e.key)) blankScreen(false)
+    return
+  }
   if(!el('zoom').hidden){clearZoom();return}
+  if(e.key!=='Enter' && !/^\d$/.test(e.key)) cancelJump()
   if(e.key==='Escape' || e.key.toLowerCase()==='f')send('stop')
   else if(['ArrowRight',' ','PageDown'].includes(e.key))advance(1)
   else if(['ArrowLeft','PageUp'].includes(e.key))advance(-1)
@@ -893,7 +946,7 @@ function playerKey(e){
   else if(e.key==='Enter')goNumber()
   else if(/^\d$/.test(e.key)){
     clearTimeout(jumpTimer)
-    jump=(jump+e.key).slice(-4)
+    jump=(jump+e.key).slice(-Math.max(4,String(slides.length).length))
     el('jump').hidden=false
     el('jump').textContent=jump
     jumpTimer=setTimeout(goNumber,1300)
@@ -902,6 +955,9 @@ function playerKey(e){
 el('screen').onclick=e=>{
   if(!playing) return
   e.preventDefault()
+  if(!el('resume').hidden) return blankScreen(false)
+  hideControls()
+  cancelJump()
   if(!el('zoom').hidden){clearZoom();return}
   const a=e.target.closest('a[href]')
   if(a) return send('link',{href:a.href})
