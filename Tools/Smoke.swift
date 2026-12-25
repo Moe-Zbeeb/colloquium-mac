@@ -25,6 +25,10 @@ extension Studio {
       try png.write(to: folder.appendingPathComponent(filename))
     }
     do {
+      if ProcessInfo.processInfo.environment["COLLOQUIUM_STRESS"] == "1" {
+        try await checkLargeExports(in: folder)
+        exit(0)
+      }
       let recognized = UTType.types(
         tag: "colloquium", tagClass: .filenameExtension, conformingTo: .data)
       guard readableTypes.contains(.slidesFile), recognized.allSatisfy(readableTypes.contains)
@@ -83,6 +87,10 @@ extension Studio {
       let file = folder.appendingPathComponent("roundtrip.colloquium")
       remember(file)
       _ = try await save()
+      let saved = try String(contentsOf: file, encoding: .utf8)
+      guard try await js("return studio.snapshot()") as? String == saved else {
+        throw AppError("Streaming changed the saved document.")
+      }
       try await check("!studio.metadata().dirty")
       try await execute("studio.command('new')")
       try await check("studio.metadata().count===3 && !studio.metadata().dirty")
@@ -138,6 +146,11 @@ extension Studio {
       for kind in ["html", "zip", "pdf"] {
         try await export(kind, to: folder.appendingPathComponent("Commute." + kind))
       }
+      let expectedHTML = try await js("return studio.portable()") as? String
+      let actualHTML = try String(
+        contentsOf: folder.appendingPathComponent("Commute.html"), encoding: .utf8)
+      guard expectedHTML == actualHTML else { throw AppError("Streaming changed HTML contents.") }
+      try await checkInterruptedWrite(in: folder)
       try await checkNavigation()
       try await checkTimeline(in: folder)
       try await checkMarkdown()

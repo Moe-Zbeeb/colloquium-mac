@@ -354,10 +354,9 @@ final class Studio: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptM
 
   func save(_ saveAs: Bool = false) async throws -> Bool {
     guard let file = (saveAs ? nil : document) ?? destination("save") else { return false }
-    guard let state = try await js("return studio.snapshot()") as? String else {
-      throw AppError("No document is available.")
-    }
-    try Data(state.utf8).write(to: file, options: .atomic)
+    window.title = "Saving \(file.lastPathComponent)…"
+    defer { syncTitle() }
+    try await transfer("save", to: file)
     remember(file)
     _ = try await js("studio.saved()")
     return true
@@ -380,11 +379,7 @@ final class Studio: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptM
   }
 
   func export(_ kind: String, to file: URL) async throws {
-    defer {
-      window.ignoresMouseEvents = false
-      syncTitle()
-    }
-    window.ignoresMouseEvents = true
+    defer { syncTitle() }
     window.title = "Exporting \(kind.uppercased())…"
     if kind == "pdf" {
       let writer = SlidePDFWriter(webView: web)
@@ -399,17 +394,7 @@ final class Studio: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptM
       }
       _ = try await js("studio.command('stop')")
     } else {
-      let script = kind == "zip" ? "return studio.source()" : "return studio.portable()"
-      guard let value = try await js(script) as? String else {
-        throw AppError("Cannot prepare the file.")
-      }
-      try await Task.detached(priority: .userInitiated) {
-        if kind == "zip" {
-          try ExportFiles.zip(value, to: file)
-        } else {
-          try ExportFiles.html(value, to: file)
-        }
-      }.value
+      try await transfer(kind, to: file)
     }
     _ = try await js("studio.notify(label)", ["label": "Exported \(file.lastPathComponent)"])
   }

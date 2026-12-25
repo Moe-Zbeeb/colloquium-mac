@@ -186,11 +186,13 @@ function slideHTML(s,i) {
   const raw=uri64(fill(s,i,'md'))
   return slot.replace(/<section class="([^"]+)"/,(m,name)=>'<section class="'+name+cls+'" data-index="'+i+'" data-colloquium-md="'+raw+'"')
 }
-function deckHTML() {
+function* htmlParts() {
   const head=kit.head.replace(/<title>.*?<\/title>/,()=>'<title>'+html(title())+'</title>')
   const libs=all(document,'script[data-library]').map(k=>k.outerHTML).join('\n')
   const end=kit.end.replace(/data-main-slides="\d+"/,'data-main-slides="'+slides.length+'"').replace(/>1 \/ \d+</,'>1 / '+slides.length+'<')
-  return head+el('deck-css').outerHTML+libs+el('third-party-notices').outerHTML+kit.body+slides.map(slideHTML).join('\n')+end
+  yield head+el('deck-css').outerHTML+libs+el('third-party-notices').outerHTML+kit.body
+  for(const [i,slide] of slides.entries()) yield (i?'\n':'')+slideHTML(slide,i)
+  yield end
 }
 function markdown() {
   const front=kit.front.replace(/^title: .+$/m,()=>'title: '+JSON.stringify(title())).replace(/^author: .+$/m,()=>'author: '+JSON.stringify(slides[0].fields[5])).replace(/^  left: .+$/m,()=>'  left: '+JSON.stringify(slides[0].fields[3])).replace(/^  center: .+$/m,()=>'  center: '+JSON.stringify(title()))
@@ -639,7 +641,7 @@ el('canvas').ondragleave=()=>el('canvas').classList.remove('dragging')
 document.addEventListener('drop',e=>{
   e.preventDefault()
   el('canvas').classList.remove('dragging')
-  if(playing || printing) return
+  if(transfer || playing || printing) return
   const file=e.dataTransfer.files[0]
   if(!file) return
   if(el('imagebox').open) loadPicture(file)
@@ -651,7 +653,7 @@ document.addEventListener('drop',e=>{
   else if(!document.querySelector('dialog[open]')) note('Choose a slide with a figure first.')
 })
 document.addEventListener('paste',e=>{
-  if(playing || printing) return
+  if(transfer || playing || printing) return
   const file=e.clipboardData.files[0]
   if(!file || !fig(current().layout)) return
   if(el('imagebox').open) loadPicture(file)
@@ -664,7 +666,7 @@ function exportsOpen(state) {
   el('options').hidden=!state
   el('export').setAttribute('aria-expanded',String(state))
 }
-function source() {
+function archive() {
   const images={...kit.assets}
   for(const [n,s] of slides.entries()){
     for(const [key,pic] of Object.entries(s.images)) images[imagePath(s,n,key).slice(7)]=pic.data
@@ -672,7 +674,46 @@ function source() {
       if(data) images[logoPath(data,n,i).slice(7)]=data
     })
   }
-  return JSON.stringify({markdown:markdown(),theme:kit.theme,guide:kit.guide,images,notices:JSON.parse(el('third-party-notices').textContent)})
+  return {markdown:markdown(),theme:kit.theme,guide:kit.guide,images,notices:JSON.parse(el('third-party-notices').textContent)}
+}
+function* documentParts() {
+  yield '{"version":1,"slides":['
+  for(const [i,slide] of slides.entries()) yield (i?',':'')+JSON.stringify(slide)
+  yield '],"at":'+at+'}'
+}
+function* fileParts(kind) {
+  if(kind==='zip') {
+    const {markdown,theme,guide,images,notices}=archive()
+    yield {name:'slides.md',content:markdown}
+    yield {name:'theme.css',content:theme}
+    yield {name:'README.md',content:guide}
+    for(const [name,content] of Object.entries(notices)) yield {name:'assets/'+name,content}
+    for(const [name,content] of Object.entries(images)) yield {name:'assets/'+name,content,encoded:true}
+    return
+  }
+  let buffer=''
+  for(const part of kind==='html'?htmlParts():documentParts()) {
+    buffer+=part
+    if(buffer.length>=512*1024) {
+      yield {content:buffer}
+      buffer=''
+    }
+  }
+  if(buffer) yield {content:buffer}
+}
+let transfer=null
+function beginTransfer(kind) {
+  if(transfer || !['save','html','zip'].includes(kind)) throw Error('Cannot start the file transfer.')
+  transfer=fileParts(kind)
+  document.body.inert=true
+}
+function nextPart() {
+  const {value,done}=transfer.next()
+  return done?{done:true}:value
+}
+function endTransfer() {
+  transfer=null
+  document.body.inert=false
 }
 el('canvas').onclick=e=>{
   e.preventDefault()
@@ -723,6 +764,7 @@ document.addEventListener('click',e=>{
   }
 })
 document.addEventListener('keydown',e=>{
+  if(transfer) return
   if(document.querySelector('dialog[open]') || e.target===el('notes')) return
   if(playing || printing) return playerKey(e)
   const key=e.key.toLowerCase()
@@ -819,7 +861,7 @@ for(const button of all(el('handbook'),'[data-run]')) button.onclick=()=>{
   send(button.dataset.run)
 }
 function canAct(action) {
-  return !playing && !printing && (!document.querySelector('dialog[open]') ||
+  return !transfer && !playing && !printing && (!document.querySelector('dialog[open]') ||
     (el('palette').open && ['actions','find'].includes(action)) ||
     (el('handbook').open && topics.includes(action)))
 }
@@ -1070,7 +1112,9 @@ async function printPage(index){
   return {width:area.width,links}
 }
 window.studio={
-  command,load,printPage,portable:deckHTML,source,
+  command,load,printPage,beginTransfer,nextPart,endTransfer,
+  portable:()=>Array.from(htmlParts()).join(''),
+  source:()=>JSON.stringify(archive()),
   snapshot:()=>JSON.stringify({version:1,slides,at}),
   saved:()=>{lastSave=new WeakSet([slides]);onDisk=true;notesRow=null;report();note('Saved')},
   notify:note,
