@@ -1,5 +1,6 @@
 import AppKit
 import Foundation
+import UniformTypeIdentifiers
 import WebKit
 
 extension Studio {
@@ -24,6 +25,12 @@ extension Studio {
       try png.write(to: folder.appendingPathComponent(filename))
     }
     do {
+      let recognized = UTType.types(
+        tag: "colloquium", tagClass: .filenameExtension, conformingTo: .data)
+      guard readableTypes.contains(.slidesFile), recognized.allSatisfy(readableTypes.contains)
+      else {
+        throw AppError("The Open panel is missing a registered deck type.")
+      }
       try await execute("studio.command('sample')")
       try await check("studio.metadata().count===8 && !studio.metadata().dirty")
       try await execute("studio.select(2); await document.fonts.ready")

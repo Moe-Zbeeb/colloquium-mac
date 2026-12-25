@@ -15,7 +15,7 @@ struct AppError: LocalizedError {
 
 @MainActor
 final class Studio: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptMessageHandler,
-  WKNavigationDelegate, WKUIDelegate
+  WKNavigationDelegate, WKUIDelegate, NSMenuDelegate
 {
   var window: NSWindow!
   var web: WKWebView!
@@ -112,6 +112,9 @@ final class Studio: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptM
     let file = menu("File")
     insert(file, "New Presentation", "new", "n")
     insert(file, "Open…", "open", "o")
+    let recent = NSMenu(title: "Open Recent")
+    recent.delegate = self
+    file.addItem(withTitle: "Open Recent", action: nil, keyEquivalent: "").submenu = recent
     insert(file, "Open Example Presentation", "sample")
     file.addItem(.separator())
     insert(file, "Save", "save", "s")
@@ -166,6 +169,42 @@ final class Studio: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptM
     insert(help, "Using Markdown", "markdownHelp")
     insert(help, "Keyboard Shortcuts", "shortcuts", "/")
     NSApp.helpMenu = help
+  }
+
+  func menuNeedsUpdate(_ menu: NSMenu) {
+    menu.removeAllItems()
+    let files = NSDocumentController.shared.recentDocumentURLs
+    for file in files {
+      let name =
+        files.filter { $0.lastPathComponent == file.lastPathComponent }.count > 1
+        ? file.lastPathComponent + " — " + file.deletingLastPathComponent().lastPathComponent
+        : file.lastPathComponent
+      let item = menu.addItem(withTitle: name, action: #selector(openRecent(_:)), keyEquivalent: "")
+      item.target = self
+      item.representedObject = file
+      item.toolTip = file.path
+    }
+    if files.isEmpty {
+      menu.addItem(withTitle: "No Recent Presentations", action: nil, keyEquivalent: "")
+    } else {
+      menu.addItem(.separator())
+      menu.addItem(withTitle: "Clear Menu", action: #selector(clearRecent(_:)), keyEquivalent: "")
+        .target = self
+    }
+  }
+
+  @objc func openRecent(_ sender: NSMenuItem) {
+    guard let file = sender.representedObject as? URL else { return }
+    if file.standardizedFileURL == document?.standardizedFileURL {
+      window.makeKeyAndOrderFront(nil)
+    } else {
+      run("open", file: file)
+    }
+  }
+
+  @objc func clearRecent(_ sender: NSMenuItem) {
+    NSDocumentController.shared.clearRecentDocuments(sender)
+    defaults.removeObject(forKey: "lastPresentation")
   }
 
   @objc func menuCommand(_ sender: NSMenuItem) {
@@ -284,9 +323,15 @@ final class Studio: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptM
     remember(importing ? nil : file)
   }
 
+  var readableTypes: [UTType] {
+    let registered = UTType.types(
+      tag: "colloquium", tagClass: .filenameExtension, conformingTo: .data)
+    return [.slidesFile, .html] + registered.filter { $0 != .slidesFile }
+  }
+
   func openFile() -> URL? {
     let panel = NSOpenPanel()
-    panel.allowedContentTypes = [.slidesFile, .html]
+    panel.allowedContentTypes = readableTypes
     panel.canChooseDirectories = false
     panel.message = "Open a Colloquium deck or an editable Colloquium HTML file."
     panel.allowsMultipleSelection = false
