@@ -307,19 +307,18 @@ final class Studio: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptM
     guard importing || ext == "colloquium" else {
       throw AppError("Select a .colloquium deck or an editable HTML copy.")
     }
-    var state = try String(contentsOf: file, encoding: .utf8)
-    if importing {
-      guard let start = state.range(of: "<script type=\"application/json\" id=\"saved\">"),
-        let end = state.range(of: "</script>", range: start.upperBound..<state.endIndex)
-      else {
-        throw AppError(
-          "Choose an editable Colloquium HTML copy. Exported presentations contain no editable document."
-        )
+    window.title = "Opening \(file.lastPathComponent)…"
+    defer { syncTitle() }
+    _ = try await js("studio.beginTransfer('open')")
+    do {
+      try await DocumentReader.read(file) { text in
+        _ = try await self.js("studio.receive(text)", ["text": text])
       }
-      state = String(state[start.upperBound..<end.lowerBound])
+      _ = try await js("return studio.finishOpening(importing)", ["importing": importing])
+    } catch {
+      _ = try? await js("studio.endTransfer()")
+      throw error
     }
-    _ = try await js(
-      "return studio.load(state,existing)", ["state": state, "existing": !importing])
     remember(importing ? nil : file)
   }
 

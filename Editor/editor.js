@@ -703,9 +703,24 @@ function* fileParts(kind) {
 }
 let transfer=null
 function beginTransfer(kind) {
-  if(transfer || !['save','html','zip'].includes(kind)) throw Error('Cannot start the file transfer.')
-  transfer=fileParts(kind)
+  if(transfer || !['open','save','html','zip'].includes(kind)) throw Error('Cannot start the file transfer.')
+  transfer=kind==='open'?[]:fileParts(kind)
   document.body.inert=true
+}
+function receive(text) {
+  transfer.push(text)
+}
+function finishOpening(importing) {
+  let state=transfer.join('')
+  endTransfer()
+  if(importing) {
+    const marker='<script type="application/json" id="saved">'
+    const start=state.indexOf(marker)
+    const end=state.indexOf('<\/script>',start+marker.length)
+    if(start<0 || end<0) throw Error('Choose an editable Colloquium HTML copy. Exported slides contain no editable document.')
+    state=state.slice(start+marker.length,end)
+  }
+  return load(state.replace(/^\uFEFF/,''),!importing)
 }
 function nextPart() {
   const {value,done}=transfer.next()
@@ -1112,7 +1127,7 @@ async function printPage(index){
   return {width:area.width,links}
 }
 window.studio={
-  command,load,printPage,beginTransfer,nextPart,endTransfer,
+  command,load,printPage,beginTransfer,receive,finishOpening,nextPart,endTransfer,
   portable:()=>Array.from(htmlParts()).join(''),
   source:()=>JSON.stringify(archive()),
   snapshot:()=>JSON.stringify({version:1,slides,at}),

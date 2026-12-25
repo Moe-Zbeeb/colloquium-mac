@@ -151,6 +151,7 @@ extension Studio {
         contentsOf: folder.appendingPathComponent("Commute.html"), encoding: .utf8)
       guard expectedHTML == actualHTML else { throw AppError("Streaming changed HTML contents.") }
       try await checkInterruptedWrite(in: folder)
+      try await checkOpening(in: folder)
       try await checkNavigation()
       try await checkTimeline(in: folder)
       try await checkMarkdown()
