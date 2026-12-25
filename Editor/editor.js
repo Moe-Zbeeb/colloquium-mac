@@ -672,6 +672,10 @@ document.addEventListener('keydown',e=>{
   if(playing || printing) return playerKey(e)
   const key=e.key.toLowerCase()
   if(e.ctrlKey || e.metaKey) {
+    if(key==='/') {
+      e.preventDefault()
+      return command('shortcuts')
+    }
     if(key==='k' || key==='f') {
       e.preventDefault()
       return command(key==='k'?'actions':'find')
@@ -683,6 +687,10 @@ document.addEventListener('keydown',e=>{
     if(key==='s') save()
     if(key==='p') printDeck()
     return
+  }
+  if(key==='?') {
+    e.preventDefault()
+    return command('shortcuts')
   }
   if(key==='escape') exportsOpen(false)
   if(key==='home' || key==='end') {
@@ -740,15 +748,32 @@ const palette=installActions({
 })
 el('quick').onclick=()=>command('actions')
 el('where').onclick=()=>command('find')
+const topics=['help','markdownHelp','shortcuts']
+function guide(topic) {
+  const dialog=el('handbook')
+  for(const page of all(dialog,'[data-guide]')) page.hidden=page.dataset.guide!==topic
+  for(const button of all(dialog,'[data-topic]')) button.setAttribute('aria-pressed',String(button.dataset.topic===topic))
+  if(!dialog.open) dialog.showModal()
+  dialog.querySelector('.guide-content').scrollTop=0
+  dialog.querySelector('[aria-pressed="true"]').focus({preventScroll:true})
+}
+el('open-help').onclick=()=>command('help')
+for(const button of all(el('handbook'),'[data-topic]')) button.onclick=()=>guide(button.dataset.topic)
+for(const button of all(el('handbook'),'[data-run]')) button.onclick=()=>{
+  el('handbook').close()
+  send(button.dataset.run)
+}
 function canAct(action) {
   return !playing && !printing && (!document.querySelector('dialog[open]') ||
-    (el('palette').open && ['actions','find'].includes(action)))
+    (el('palette').open && ['actions','find'].includes(action)) ||
+    (el('handbook').open && topics.includes(action)))
 }
 function command(action){
   if(action==='stop'){stop();return}
   if(!canAct(action)) return false
   exportsOpen(false)
   if(action==='actions' || action==='find') palette.open(action==='find'?'slides':'all')
+  if(topics.includes(action)) guide(action)
   if(action==='notes') el('notes-toggle').click()
   if(action==='new' || action==='sample'){
     const cover=fresh(0)

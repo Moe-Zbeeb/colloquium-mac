@@ -64,6 +64,17 @@ extension Studio {
       document.getElementById('palette').close()
       studio.select(2)
       """)
-    print("Verified native ⌘K and ⌘F, action ranking, slide search and layout insertion")
+    try await testShortcut("shortcuts", key: "/", code: 44)
+    _ = try await js(
+      """
+      const help=document.getElementById('handbook')
+      if(!help.open || help.querySelector('[data-guide="shortcuts"]').hidden) throw Error('Shortcut reference did not open')
+      for(const name of ['help','markdownHelp','shortcuts']){
+        help.querySelector('[data-topic="'+name+'"]').click()
+        if(help.querySelector('[data-guide="'+name+'"]').hidden) throw Error('Missing help topic')
+      }
+      help.close()
+      """)
+    print("Verified native ⌘K, ⌘F and ⌘/, action ranking, slide search, layout insertion and help")
   }
 }

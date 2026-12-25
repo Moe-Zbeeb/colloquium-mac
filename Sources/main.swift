@@ -161,6 +161,11 @@ final class Studio: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptM
       withTitle: "Minimize", action: #selector(NSWindow.performMiniaturize(_:)), keyEquivalent: "m")
     win.addItem(withTitle: "Zoom", action: #selector(NSWindow.performZoom(_:)), keyEquivalent: "")
     NSApp.windowsMenu = win
+    let help = menu("Help")
+    insert(help, "Getting Started", "help")
+    insert(help, "Using Markdown", "markdownHelp")
+    insert(help, "Keyboard Shortcuts", "shortcuts", "/")
+    NSApp.helpMenu = help
   }
 
   @objc func menuCommand(_ sender: NSMenuItem) {

@@ -16,4 +16,5 @@ __pycache__/
 *.mp4
 *.html
 !Editor/editor.html
+!Editor/guide.html
 Decks/

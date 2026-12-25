@@ -115,6 +115,7 @@ footer:
         "@UI@": read(editor / "editor.css"),
         "@DATA@": packed(kit),
         "@EXAMPLE@": packed(example),
+        "@GUIDE@": read(editor / "guide.html"),
         "@ACTIONS@": read(editor / "actions.js"),
         "@CODE@": read(editor / "editor.js"),
     }

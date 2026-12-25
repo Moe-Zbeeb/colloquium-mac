@@ -1,6 +1,7 @@
 function installActions({el,frames,command,send,select,slides,position,add}) {
   const dialog=el('palette'),input=el('query'),list=el('choices'),results=el('results')
   const icons={
+    help:'M22 12a10 10 0 1 0-20 0 10 10 0 1 0 20 0 M9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2 M12 17v.1',
     add:'M4 4h16v16H4z M12 8v8 M8 12h8',
     find:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0 M15 15l6 6',
     copy:'M9 9h12v12H9z M15 5V3H3v12h2',
@@ -41,9 +42,12 @@ function installActions({el,frames,command,send,select,slides,position,add}) {
     ['buildPowerPoint','Export Markdown to PowerPoint','','markdown','md pptx cli'],
     ['examples','Copy Markdown example projects','','copy','colloquium source samples'],
     ['copyCommand','Copy CLI command','','markdown','terminal path'],
-    ['showCLI','Show CLI in Finder','','markdown','reveal folder terminal']
+    ['showCLI','Show CLI in Finder','','markdown','reveal folder terminal'],
+    ['help','Getting started','','help','learn guide help welcome'],
+    ['markdownHelp','Using Markdown','','help','learn guide help examples'],
+    ['shortcuts','Keyboard shortcuts','⌘/','help','keys controls commands help']
   ]
-  const direct=new Set(['add','find','dupe','notes','earlier','later','remove','undo','redo'])
+  const direct=new Set(['add','find','dupe','notes','earlier','later','remove','undo','redo','help','shortcuts','markdownHelp'])
   const rowHeight=44
   const index=new WeakMap()
   const normalize=text=>text.toLocaleLowerCase().normalize('NFD').replace(/\p{M}/gu,'')

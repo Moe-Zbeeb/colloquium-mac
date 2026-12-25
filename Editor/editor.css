@@ -424,3 +424,56 @@
   background:black;
   cursor:none;
 }
+#hints #open-help {
+  width:22px;
+  height:22px;
+  flex:none;
+  padding:0;
+  font-size:13px;
+  border-radius:50%;
+  color:#536a87;
+  background:transparent;
+  border-color:#bbc9dc;
+}
+#hints #open-help:hover {background:white}
+#handbook {
+  width:min(680px,92vw);
+  padding:0;
+  overflow:hidden;
+}
+#handbook[open] {display:flex;flex-direction:column}
+#handbook .dialogtitle {margin:0;padding:18px 22px 12px}
+#handbook h2 {font-size:18px;letter-spacing:-.02em}
+#handbook nav {display:flex;gap:18px;border-bottom:1px solid #e0e6f0;padding:0 26px}
+#handbook nav button {padding:10px 3px;color:var(--muted);border:0;border-bottom:2px solid transparent;border-radius:0;background:transparent}
+#handbook nav button:focus-visible {outline-offset:1px}
+#handbook nav button[aria-pressed=true] {color:var(--brand);border-bottom-color:var(--brand)}
+#handbook nav button:hover {color:var(--brand)}
+.guide-content {padding:22px 28px 27px;overflow:auto;overscroll-behavior:contain;-webkit-user-select:text}
+#handbook h3 {font-size:15px;letter-spacing:-.015em;line-height:1.4;font-weight:660;color:var(--ink);margin:19px 0 0}
+#handbook h3:first-child {margin-top:0}
+#handbook p, #handbook ol {font-size:14px;line-height:1.55;font-weight:420;color:#455a72;margin:5px 0 0}
+#handbook ol {padding-left:22px}
+#handbook li {margin:5px 0;padding-left:2px}
+#handbook kbd {background:#f1f4f9;border:1px solid #e0e6ee;border-radius:5px;padding:1px 4px;color:var(--ink);white-space:nowrap}
+.guide-buttons {display:flex;gap:9px;margin:12px 0 20px}
+.guide-buttons button {padding:7px 12px;font-weight:550}
+.shortcut-columns {display:grid;grid-template-columns:1fr 1fr;gap:38px}
+.shortcut-columns dl {display:grid;grid-template-columns:1fr auto;align-items:baseline;margin:7px 0 0}
+.shortcut-columns :is(dt,dd) {font-size:13px;padding:7px 0;border-bottom:1px solid #edf1f6;font-weight:460;line-height:1.45}
+.shortcut-columns dd {font-weight:580;color:#164e98;white-space:nowrap;text-align:right;margin:0}
+@media (max-width:650px) {
+  .shortcut-columns {grid-template-columns:1fr;gap:18px}
+  #handbook nav {gap:8px;padding-inline:15px}
+  #handbook nav button {font-size:12px}
+}
+@media (max-height:675px) {
+  #handbook {max-height:95vh}
+  #handbook .dialogtitle {padding-block:10px 5px}
+  #handbook nav button {padding-block:7px}
+  #handbook h3 {margin-top:13px}
+  .guide-content {padding:14px 24px 16px}
+  .shortcut-columns :is(dt,dd) {padding:5px 0}
+  #handbook p, #handbook ol {font-size:13px;line-height:1.45}
+  .guide-buttons {margin:10px 0 14px}
+}

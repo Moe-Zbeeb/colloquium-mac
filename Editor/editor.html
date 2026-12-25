@@ -62,9 +62,10 @@
     </div>
     <div id="work"><div id="canvas" class="sheet"></div></div>
     <div id="notepane" hidden><textarea id="notes" aria-label="Speaker notes" placeholder="Add speaker notes for this slide"></textarea></div>
-    <div id="hints" role="status"><button id="notes-toggle" aria-expanded="false">Notes</button><span id="tip">Click text to edit it.</span><span class="stretch"></span><span id="status">Saved</span></div>
+    <div id="hints" role="status"><button id="notes-toggle" aria-expanded="false">Notes</button><span id="tip">Click text to edit it.</span><span class="stretch"></span><span id="status">Saved</span><button id="open-help" title="Getting started and keyboard shortcuts (⌘/)" aria-label="Help" aria-haspopup="dialog">?</button></div>
   </main>
 </div>
+@GUIDE@
 <dialog id="palette" aria-label="Quick Actions">
   <div class="palette-input"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.75"/><path d="m16 16 5 5"/></svg>
     <input id="query" type="text" role="combobox" aria-expanded="true" aria-controls="choices" aria-autocomplete="list" aria-label="Search actions, slides or layouts" autocomplete="off" spellcheck="false">

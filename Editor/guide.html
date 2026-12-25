@@ -1,0 +1,75 @@
+<dialog id="handbook" aria-labelledby="guide-name">
+  <header class="dialogtitle">
+    <img src="Badge.png" width="36" height="36" alt="">
+    <h2 id="guide-name">Colloquium Mac</h2>
+    <span class="stretch"></span>
+    <button data-close aria-label="Close help">×</button>
+  </header>
+  <nav aria-label="Help topics">
+    <button data-topic="help">Getting started</button>
+    <button data-topic="markdownHelp">Markdown</button>
+    <button data-topic="shortcuts">Keyboard shortcuts</button>
+  </nav>
+  <div class="guide-content">
+    <section data-guide="help">
+      <h3>Make your first deck</h3>
+      <p>Open the eight-slide example or start with a blank presentation. Click text to edit it. Drop an image on a figure slot to replace it.</p>
+      <div class="guide-buttons"><button data-run="sample" class="primary">Open example</button><button data-run="new">New presentation</button></div>
+      <h3>Find a slide or add a layout</h3>
+      <p>Press <kbd>⌘F</kbd> and type a number or a phrase. Press <kbd>⌘K</kbd> and choose <b>Layouts</b> to add a slide after the current one.</p>
+      <h3>Present from here</h3>
+      <p>Press <kbd>⌘Return</kbd> to start. Use <kbd>→</kbd> to reveal the next step. Move the pointer near the bottom for controls. Press <kbd>B</kbd> to blank or restore the screen.</p>
+      <h3>Save your work and share a copy</h3>
+      <p>Save a <b>.colloquium</b> file with <kbd>⌘S</kbd> to keep editing. Export HTML for offline playback or PDF for a handout. Speaker notes stay in the editable file.</p>
+    </section>
+    <section data-guide="markdownHelp" hidden>
+      <h3>Try the original Colloquium projects</h3>
+      <p>The app includes Nathan Lambert’s Colloquium 0.3.1, its command-line tool and eight Markdown projects. No separate Python installation is needed.</p>
+      <div class="guide-buttons"><button data-run="examples" class="primary">Copy example projects…</button><button data-run="copyCommand">Copy CLI command</button></div>
+      <h3>Build your first Markdown deck</h3>
+      <ol>
+        <li>Copy the examples into a folder you can edit.</li>
+        <li>Open <b>hello/hello.md</b> in a text editor. Change the title and save.</li>
+        <li>Press <kbd>⇧⌘B</kbd> here and choose that file. Open <b>hello.html</b> in Finder.</li>
+      </ol>
+      <p>Keep linked images beside the deck. Only build trusted projects. Their HTML can reference local files or load online resources.</p>
+      <h3>Choose the right format</h3>
+      <p>The Markdown menu also exports standard Markdown decks to PowerPoint. Custom HTML layouts may lose formatting. To edit a deck visually, open its original <b>.colloquium</b> file.</p>
+    </section>
+    <section data-guide="shortcuts" hidden>
+      <div class="shortcut-columns">
+        <div>
+          <h3>Editing</h3>
+          <dl>
+            <dt>Quick Actions</dt><dd>⌘K</dd>
+            <dt>Find a slide</dt><dd>⌘F</dd>
+            <dt>New or open</dt><dd>⌘N / ⌘O</dd>
+            <dt>Save or Save As</dt><dd>⌘S / ⇧⌘S</dd>
+            <dt>Undo or redo</dt><dd>⌘Z / ⇧⌘Z</dd>
+            <dt>Add a slide</dt><dd>⇧⌘M</dd>
+            <dt>Duplicate slide</dt><dd>⌘D</dd>
+            <dt>Move earlier or later</dt><dd>⌥⌘[ / ⌥⌘]</dd>
+            <dt>Speaker notes</dt><dd>⌥⌘N</dd>
+            <dt>Export HTML or PDF</dt><dd>⌘E / ⌘P</dd>
+            <dt>Build Markdown</dt><dd>⇧⌘B</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>Presenting</h3>
+          <dl>
+            <dt>Play from here</dt><dd>⌘Return</dd>
+            <dt>Play from start</dt><dd>⇧⌘Return</dd>
+            <dt>Step back or forward</dt><dd>← / →</dd>
+            <dt>Skip a slide</dt><dd>↑ / ↓</dd>
+            <dt>Go to slide</dt><dd>Number + ↵</dd>
+            <dt>First or last slide</dt><dd>Home / End</dd>
+            <dt>Blank or resume</dt><dd>B</dd>
+            <dt>End show</dt><dd>Esc</dd>
+          </dl>
+          <h3>Quick Actions</h3>
+          <p>Use <kbd>↑</kbd> and <kbd>↓</kbd> to choose a result, <kbd>Return</kbd> to run it and <kbd>Esc</kbd> to close.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</dialog>
