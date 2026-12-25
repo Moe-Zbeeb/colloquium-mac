@@ -236,3 +236,12 @@
 #screen .slide .fragment {transition:opacity .25s ease}
 #strip .mini:empty,#catalog .mini:empty {background:#f4f6f8}
 #canvas .career-map .meeting:has(.headshot .slot) .headshot { visibility: visible; }
+#strip {flex:1;overflow-anchor:none}
+#rail {position:relative;width:100%}
+#rail button {position:absolute;margin:0}
+#rail .mini-caption {height:25px;line-height:17px}
+@media (max-width:760px) {
+  #strip {display:block}
+  #rail {height:111px}
+  #strip #rail button {width:142px}
+}

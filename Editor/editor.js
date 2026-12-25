@@ -11,7 +11,8 @@ let slides = saved.slides
 let at = 0
 let dragIndex = null
 let answer = false
-let lastSave = slides
+let lastSave = new WeakSet([slides])
+let pictures = new Set()
 let onDisk = false
 let noticeTimer
 let selected = 0
@@ -52,29 +53,43 @@ function note(text) {
   el('notice').hidden = false
   noticeTimer = setTimeout(()=>{el('notice').hidden=true},3000)
 }
-function historyState() {
-  return {slides,at,answer}
+function pictureSet(rows) {
+  const media=new Set()
+  for(const row of rows) for(const image of Object.values(row.images)) media.add(image.data)
+  return media
 }
-function change(rows,position=at,response=answer) {
-  undo.push(historyState())
-  trimHistory()
+function remember(stack,next) {
+  let bytes=0
+  if(pictures!==next) {
+    for(const data of pictures) if(!next.has(data)) bytes+=data.length
+  }
+  stack.push({slides,at,answer,pictures,bytes})
+  const other=stack===undo?redo:undo
+  let retained=undo.concat(redo).reduce((size,entry)=>size+entry.bytes,0)
+  while((retained>24*1024*1024 || undo.length+redo.length>32) && other.length+stack.length>1) {
+    retained-=(other.length?other:stack).shift().bytes
+  }
+  pictures=next
+}
+function change(rows,position=at,response=answer,next=pictures) {
   redo.length=0
+  remember(undo,next)
   slides=rows
   at=position
   answer=response
-  refresh()
+  stage()
 }
 function restore(from,to) {
   if(!from.length) return
-  to.push(historyState())
   const state=from.pop()
+  remember(to,state.pictures)
   slides=state.slides
   at=state.at
   answer=state.answer
-  refresh()
+  stage()
 }
 function select(n) {
-  if(n<0 || n>=slides.length) return
+  if(!Number.isInteger(n) || n<0 || n>=slides.length) return
   at=n
   answer=false
   stage()
@@ -94,7 +109,8 @@ function moveTo(n) {
 }
 function remove() {
   if(pinned()) return
-  change(slides.filter((s,i)=>i!==at),Math.min(at,slides.length-2),false)
+  const rows=slides.filter((s,i)=>i!==at)
+  change(rows,Math.min(at,rows.length-2),false,fig(current().layout)?pictureSet(rows):pictures)
 }
 const emphasis = (t,k) => frames[t].bold?.includes(k)
 function fieldValue(s,k,mode) {
@@ -129,9 +145,11 @@ function fill(s,n,mode) {
       const key=slots[t][position++]
       const pic=s.images[key]
       if(!pic) return orig
-      const src=mode==='md' ? imagePath(s,n,key) : pic.data
+      const source=mode==='md' || mode==='export'
+        ? ' src="'+(mode==='md'?imagePath(s,n,key):pic.data)+'"'
+        : ' data-picture="'+key+'"'
       const id=mode==='edit' ? ' data-slot="'+key+'"' : ''
-      return '<img'+id+' src="'+src+'" alt="'+html(pic.alt)+'">'
+      return '<img'+id+source+' alt="'+html(pic.alt)+'">'
     })
   }
   if(mode!=='md') {
@@ -173,6 +191,7 @@ function draw(host,s,index,editing=false,playing=false) {
   host.innerHTML=fill(s,index,playing?'live':editing?'edit':'mini')
   const slide=host.firstElementChild
   slide.classList.add('active')
+  for(const image of all(slide,'img[data-picture]')) image.src=s.images[image.dataset.picture].data
   if(!playing) for(const step of all(slide,'.career-map .fragment')) step.classList.add('visible')
   if(editing) {
     for(const node of all(host,'.slot, .math, code, h1 strong, .year')) {
@@ -207,7 +226,8 @@ function stopDrag() {
 function thumb(s,index,gallery) {
   const btn=document.createElement('button')
   btn.type='button'
-  btn.setAttribute('aria-label',(gallery?'Add ':num(index)+' ')+frames[s.layout].name)
+  btn.setAttribute('aria-label',gallery?'Add '+frames[s.layout].name:
+    'Slide '+(index+1)+' of '+slides.length+', '+frames[s.layout].name+', '+s.fields[0])
   btn.innerHTML='<div class="mini" aria-hidden="true"></div><div class="mini-caption">'+(gallery?'':'<small>'+num(index)+'</small>')+frames[s.layout].name+'</div>'
   btn.onclick=()=>{
     if(gallery) {
@@ -313,22 +333,84 @@ function stage() {
   el('flip').textContent=answer?'Hide answer':'Show answer'
   el('notes').value=current().notes || ''
   report()
-  const buttons=Array.from(el('strip').children)
-  for(const btn of buttons) btn.removeAttribute('aria-current')
-  buttons[at].setAttribute('aria-current','page')
-  buttons[at].scrollIntoView({block:'nearest',inline:'nearest'})
+  paintNavigator(true)
   draw(el('canvas'),current(),at,true)
-  requestAnimationFrame(checkBounds)
+  checkBounds()
 }
-function refresh() {
-  const strip=el('strip')
-  const scroll=strip.scrollTop
+const nearby=new Map()
+let railFrame=0
+let railExtent=0
+function clearNavigator() {
+  cancelAnimationFrame(railFrame)
+  railFrame=0
   stripObserver.disconnect()
-  strip.replaceChildren(...slides.map((s,i)=>thumb(s,i,false)))
-
-  strip.scrollTop=scroll
-  stage()
+  nearby.clear()
+  el('rail').replaceChildren()
 }
+function paintNavigator(revealSelection=false) {
+  if(!ready || playing || printing) return
+  const strip=el('strip'),rail=el('rail')
+  const horizontal=matchMedia('(max-width:760px)').matches
+  if(!horizontal) rail.style.width=''
+  const extent=horizontal?148:Math.ceil((rail.clientWidth-12)*9/16)+43
+  if(railExtent!==extent) revealSelection=true
+  railExtent=extent
+  const view=horizontal?strip.clientWidth:strip.clientHeight
+  if(!view || extent<=0) return
+  const size=slides.length*extent+'px'
+  if(horizontal) {
+    rail.style.width=size
+    rail.style.height=''
+  } else {
+    rail.style.height=size
+  }
+  const axis=horizontal?'scrollLeft':'scrollTop'
+  const inset=horizontal?5:4
+  let offset=strip[axis]
+  if(revealSelection) {
+    const start=at*extent+inset
+    if(start<offset) strip[axis]=start-inset
+    else if(start+extent>offset+view) strip[axis]=start+extent-view
+    offset=strip[axis]
+  }
+  const first=Math.max(0,Math.floor((offset-inset)/extent)-1)
+  const last=Math.min(slides.length,Math.ceil((offset+view-inset)/extent)+1)
+  const focused=rail.contains(document.activeElement)
+  for(const [index,item] of nearby) {
+    const row=slides[index]
+    if(index===dragIndex) continue
+    if(index<first || index>=last || item.cover!==slides[0].fields || item.count!==slides.length ||
+        row.fields!==item.fields || row.images!==item.images || row.links!==item.links) {
+      stripObserver.unobserve(item.button)
+      item.button.remove()
+      nearby.delete(index)
+    }
+  }
+  for(let i=last-1;i>=first;i--) {
+    let item=nearby.get(i)
+    if(!item) {
+      const {fields,images,links}=slides[i]
+      const button=thumb(slides[i],i,false)
+      item={button,fields,images,links,cover:slides[0].fields,count:slides.length}
+      nearby.set(i,item)
+      rail.insertBefore(button,nearby.get(i+1)?.button || null)
+    }
+    const button=item.button
+    button.style.top=horizontal?'0':(i*extent)+'px'
+    button.style.left=horizontal?(i*extent)+'px':'0'
+    button.tabIndex=i===at?0:-1
+    if(i===at) button.setAttribute('aria-current','page')
+    else button.removeAttribute('aria-current')
+  }
+  if(focused && revealSelection) nearby.get(at)?.button.focus({preventScroll:true})
+}
+el('strip').addEventListener('scroll',()=>{
+  if(!railFrame) railFrame=requestAnimationFrame(()=>{
+    railFrame=0
+    paintNavigator()
+  })
+},{passive:true})
+
 function updateField(input,url) {
   const rows=slides.slice()
   function write(index,k) {
@@ -491,7 +573,7 @@ function putImage(img) {
   if(img) images[imageKey]=img
   else delete images[imageKey]
   rows[at]={...current(),images}
-  change(rows)
+  change(rows,at,answer,pictureSet(rows))
 }
 el('imageform').onsubmit=e=>{
   e.preventDefault()
@@ -599,6 +681,10 @@ document.addEventListener('keydown',e=>{
     return
   }
   if(key==='escape') exportsOpen(false)
+  if(key==='home' || key==='end') {
+    e.preventDefault()
+    select(key==='home'?0:slides.length-1)
+  }
   if(['arrowleft','arrowup','arrowright','arrowdown'].includes(key)) {
     e.preventDefault()
     select(at+(['arrowleft','arrowup'].includes(key)?-1:1))
@@ -612,25 +698,6 @@ let jump=''
 let jumpTimer
 let ready=false
 let notesRow=null
-function trimHistory(){
-  while(undo.length>32) undo.shift()
-  const keys=new Set()
-  let bytes=0
-  for(let i=undo.length-1;i>=0;i--){
-    for(const row of undo[i].slides){
-      for(const {data} of Object.values(row.images)){
-        if(!keys.has(data)){
-          bytes+=data.length
-          keys.add(data)
-        }
-      }
-    }
-    if(bytes>24*1024*1024 && i<undo.length-1){
-      undo.splice(0,i+1)
-      break
-    }
-  }
-}
 function lazy(root,library){
   return new IntersectionObserver(entries=>{
     for(const e of entries){
@@ -647,15 +714,16 @@ function lazy(root,library){
 const stripObserver=lazy(el('strip'),false)
 const galleryObserver=lazy(el('catalog'),true)
 function report(){
-  const dirty=slides!==lastSave
+  const dirty=!lastSave.has(slides)
   el('status').textContent=dirty?'Edited':onDisk?'Saved':'Unsaved'
   if(ready) send('state',{dirty,position:at,count:slides.length,title:title()})
 }
 function resize(){
   if(printing || playing){sizePlayer();return}
+  paintNavigator()
   const size=el('work').getBoundingClientRect()
   const width=Math.min(size.width,size.height*16/9)
-  if(!width) return
+  if(!width || !ready) return
   el('canvas').style.width=width+'px'
   el('canvas').style.height=width*9/16+'px'
   fit(el('canvas'))
@@ -695,15 +763,16 @@ function load(state,existing=true){
   if(typeof state==='string') state=JSON.parse(state)
   validate(state)
   slides=state.slides
+  pictures=pictureSet(slides)
   at=Number.isInteger(state.at)?Math.min(slides.length-1,Math.max(0,state.at)):0
   answer=false
   notesRow=null
   onDisk=existing
-  lastSave=slides
+  lastSave=new WeakSet([slides])
   undo.length=0
   redo.length=0
   ready=true
-  refresh()
+  stage()
   resize()
   return true
 }
@@ -717,8 +786,7 @@ el('notes-toggle').onclick=()=>{
 }
 el('notes').oninput=()=>{
   if(notesRow!==current()){
-    undo.push(historyState())
-    trimHistory()
+    remember(undo,pictures)
   }
   redo.length=0
   slides=slides.slice()
@@ -755,7 +823,7 @@ function enterStage(){
   document.body.classList.add('showing')
   el('screen').hidden=false
   el('canvas').replaceChildren()
-  for(const mini of all(el('strip'),'.mini:not(:empty)')) mini.replaceChildren()
+  clearNavigator()
 }
 function start(index){
   playing=true
@@ -779,7 +847,7 @@ function stop(){
   el('screen').hidden=true
   el('player').replaceChildren()
   document.body.classList.remove('showing','printing')
-  refresh()
+  stage()
   resize()
 }
 function advance(step,skip=false){
@@ -851,10 +919,10 @@ async function printPage(index){
 window.studio={
   command,load,printPage,portable:deckHTML,source,
   snapshot:()=>JSON.stringify({version:1,slides,at}),
-  saved:()=>{lastSave=slides;onDisk=true;notesRow=null;report();note('Saved')},
+  saved:()=>{lastSave=new WeakSet([slides]);onDisk=true;notesRow=null;report();note('Saved')},
   notify:note,
   canAct:()=>!document.querySelector('dialog[open]') && !printing && !playing,
-  metadata:()=>({count:slides.length,title:title(),dirty:lastSave!==slides,position:at}),
+  metadata:()=>({count:slides.length,title:title(),dirty:!lastSave.has(slides),position:at}),
   advance,
   select
 }
