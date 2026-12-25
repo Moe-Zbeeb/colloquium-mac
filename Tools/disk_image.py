@@ -1,0 +1,14 @@
+format = "UDZO"
+filesystem = "HFS+"
+files = [".build/Colloquium Mac.app"]
+symlinks = {"Applications": "/Applications"}
+icon = "Artwork/AppIcon.icns"
+background = "builtin-arrow"
+window_rect = ((180, 180), (640, 240))
+default_view = "icon-view"
+icon_locations = {"Colloquium Mac.app": (141, 110), "Applications": (501, 110)}
+icon_size = 112
+text_size = 14
+show_status_bar = False
+show_toolbar = False
+show_sidebar = False
