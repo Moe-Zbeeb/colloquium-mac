@@ -30,9 +30,6 @@ struct MarkdownTools {
     try manager.copyItem(
       at: directory.appendingPathComponent("LICENSE"), to: scratch.appendingPathComponent("LICENSE")
     )
-    try manager.copyItem(
-      at: directory.appendingPathComponent("README.md"),
-      to: scratch.appendingPathComponent("README.md"))
     try manager.moveItem(at: scratch, to: target)
     return target
   }

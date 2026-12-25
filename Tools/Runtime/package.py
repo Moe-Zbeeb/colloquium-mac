@@ -83,6 +83,7 @@ def install():
             dest = target / relative
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(path, dest)
+    shutil.copyfile(root / "Docs/Markdown.md", target / "examples/README.md")
     subprocess.run([target / "colloquium", "--version"], check=True)
 
 

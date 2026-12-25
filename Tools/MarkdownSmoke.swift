@@ -12,6 +12,10 @@ extension Studio {
       let first = try tools.copyExamples(to: parent)
       let next = try tools.copyExamples(to: parent)
       guard first != next else { throw AppError("Copying twice must preserve the original.") }
+      let guide = try String(contentsOf: first.appendingPathComponent("README.md"), encoding: .utf8)
+      guard guide.contains("hello/hello.md") && guide.contains("⇧⌘B") else {
+        throw AppError("Missing Markdown quick start.")
+      }
       let input = first.appendingPathComponent("hello/hello.md")
       let html = try tools.build(input, as: .html, replace: false)
       let output = try String(contentsOf: html, encoding: .utf8)
