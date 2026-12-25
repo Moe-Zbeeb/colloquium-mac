@@ -7,7 +7,7 @@ case "$#" in
 esac
 case "$mode" in
   release) bundle=".build/Colloquium Mac.app"; set -- ;;
-  test) bundle=".build/Colloquium Tests.app"; set -- -DTEST Tools/Smoke.swift ;;
+  test) bundle=".build/Colloquium Tests.app"; set -- -DTEST Tools/*Smoke.swift ;;
   *) echo "Usage: sh build.sh [test]" >&2; exit 2 ;;
 esac
 if ! command -v uv >/dev/null; then

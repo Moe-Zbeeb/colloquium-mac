@@ -112,6 +112,7 @@ extension Studio {
       for kind in ["html", "zip", "pdf"] {
         try await export(kind, to: folder.appendingPathComponent("Commute." + kind))
       }
+      try await checkMarkdown()
       print("Verified all 69 layouts, editing, notes, undo, playback, saving, HTML, ZIP and PDF")
       exit(0)
     } catch {

@@ -146,6 +146,13 @@ final class Studio: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptM
     insert(show, "From Current Slide", "play", "\r")
     insert(show, "From Beginning", "begin", "\r", [.command, .shift])
     insert(show, "End Show", "stop", ".")
+    let markdown = menu("Markdown")
+    insert(markdown, "Build Markdown as HTML…", "buildMarkdown", "b", [.command, .shift])
+    insert(markdown, "Export Markdown to PowerPoint…", "buildPowerPoint")
+    markdown.addItem(.separator())
+    insert(markdown, "Copy Example Projects…", "examples")
+    insert(markdown, "Copy CLI Command", "copyCommand")
+    insert(markdown, "Show CLI in Finder", "showCLI")
     let win = menu("Window")
     win.addItem(
       withTitle: "Minimize", action: #selector(NSWindow.performMiniaturize(_:)), keyEquivalent: "m")
@@ -369,6 +376,11 @@ final class Studio: NSObject, NSApplicationDelegate, NSWindowDelegate, WKScriptM
           return
         }
         switch action {
+        case "buildMarkdown": try await buildMarkdown(as: .html)
+        case "buildPowerPoint": try await buildMarkdown(as: .pptx)
+        case "examples": try await copyExamples()
+        case "copyCommand": try await copyCommand()
+        case "showCLI": NSWorkspace.shared.activateFileViewerSelecting([markdownTools.executable])
         case "open":
           guard let url = file ?? openFile(), try await allowChange() else { return }
           try await load(url)
